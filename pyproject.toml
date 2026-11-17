@@ -1,0 +1,9 @@
+[project]
+name = "gt-final-workspace"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "networkx[default]>=3.7",
+]
