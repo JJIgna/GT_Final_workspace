@@ -1,5 +1,3 @@
-from random import randint
-
 import networkx as nx
 
 colors = [
@@ -18,31 +16,55 @@ colors = [
 
 # generte graph
 G: nx.Graph
-G = nx.random_regular_graph(3, 10)
+G = nx.random_regular_graph(7, 40)
 
 # save edges
 E = set()
 for e in G.edges():
     E.add(e)
 
-S = set()
-
-for n in G:
-    S.add(tuple(G.nodes(data="color")))
-
-for n in S:
-    i = randint(0,10)
-    n[1] = colors[i]
-
-print(S)
 
 # alg
-# intialize
+# initialize
+S = set()
+V = set(G)
 
-# generate max indep set
-# give color
-# add to set(set)
-# remove from graph
+while len(V) > 0:
+    # initialize
+    s = set()
+
+    # generate max indep set
+    # initial set up
+    v1 = max(V, key=lambda n: G.degree[n])
+    s.add(v1)
+    U2 = set(G[v1])
+    U1 = (set(G) - s) - U2
+
+    while len(U1) > 0:
+        canidates = []
+        # find canidates for max idep set
+        # find number of neighbors in U2 for all v in U1
+        for v in U1:
+            canidates.append((v, len(set(G[v]) & U2)))
+        # sort by number of neighbors
+        canidates.sort(reverse=True, key=lambda x: x[1])
+        # remove all less than max / find possible ties
+        for c in canidates.copy():
+            if c[1] != canidates[0][1]:
+                canidates.remove(c)
+        # break tie and add new vertex
+        c = min(canidates, key=lambda x: len(set(G[x[0]]) & U1))
+        s.add(c[0])
+        U2 |= set(G[c[0]])
+        U1 -= U2 | {c[0]}
+
+    # add to set(set)
+    S.add(tuple(s))
+
+    # remove from graph
+    V -= s
+    G.remove_nodes_from(s)
+
 # repeat until no verts left
 
 # build new graph
@@ -51,6 +73,12 @@ g = nx.Graph()
 
 # add nodes
 
+for c, s in enumerate(S):
+    for v in s:
+        g.add_node(v, color=colors[c])
+
+# add edges
 g.add_edges_from(E)
 
 # write to graphml
+nx.write_graphml(g, "./graphs/RFL4r40v.graphml")
