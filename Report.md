@@ -48,11 +48,13 @@ Recursive Largest First for RFL is a graph coloring algorithm created by Frank T
    
    1. Let C denote the set of all vertices adjacent to at least one  colored vertex and let U denote the set of all vertices adjacent to only uncolored vertices.
 
-2. Find a vertex in set U with maximal degree to vertices in set C. Ties are broken by selecting the vertex with minimal degree in set U. Color with vertex x as well.
+2. Find a vertex in set U with maximal degree to vertices in set C. Ties are broken by selecting the vertex with minimal degree in set U. Color the vertex with x as well.
 
-3. Repeat step 2. 
+3. Repeat step 2 until U is empty. 
 
-4. Once set U is empty, repeated on a subgraph containing only the uncolored vertices. On every new subgraph, change x to a new color. 
+4. Once set U is empty, repeat from step 1 on the uncolored subgraph. On every new subgraph, change x to a new color. 
+
+5. Stop once all vertices are colored.
 
 #### Implementation
 
@@ -68,9 +70,9 @@ My implementation follows step for step with no major deviations. There are two 
 
 [2] Frank Thomson Leighton, "A Graph Coloring Algorithm for Large Scheduling Problems," *J Res Natl Bur Stand*, vol. 84, no. 6, pp. 489-506, Nov/Dec, 1979, doi:10.6028/jres.084.024.
 
-
-
 Notes:
+
+
 
 no citations, just list an
 

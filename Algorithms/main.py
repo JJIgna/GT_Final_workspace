@@ -1,7 +1,7 @@
+import networkx as nx
 from dedegnx import Decreasing_Degree
 from DSATUR import DSATUR
 from RFLnx import RFL
-import networkx as nx
 
 colors = [
     "red",
@@ -17,7 +17,7 @@ colors = [
     "lime",
 ]
 
-G = nx.powerlaw_cluster_graph(300, 5, .02)
+G = nx.powerlaw_cluster_graph(300, 5, 0.02)
 
 name = "power300n5m02p"
 
