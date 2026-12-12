@@ -1,791 +1,3894 @@
-<?xml version='1.0' encoding='utf-8'?>
-<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
-  <key id="d1" for="node" attr.name="deg" attr.type="long" />
-  <key id="d0" for="node" attr.name="color" attr.type="string" />
-  <graph edgedefault="undirected">
-    <node id="0">
-      <data key="d0">red</data>
-      <data key="d1">32</data>
-    </node>
-    <node id="1">
-      <data key="d0">yellow</data>
-      <data key="d1">26</data>
-    </node>
-    <node id="2">
-      <data key="d0">blue</data>
-      <data key="d1">1</data>
-    </node>
-    <node id="3">
-      <data key="d0">yellow</data>
-      <data key="d1">12</data>
-    </node>
-    <node id="4">
-      <data key="d0">yellow</data>
-      <data key="d1">9</data>
-    </node>
-    <node id="5">
-      <data key="d0">blue</data>
-      <data key="d1">30</data>
-    </node>
-    <node id="6">
-      <data key="d0">green</data>
-      <data key="d1">30</data>
-    </node>
-    <node id="7">
-      <data key="d0">green</data>
-      <data key="d1">20</data>
-    </node>
-    <node id="8">
-      <data key="d0">red</data>
-      <data key="d1">17</data>
-    </node>
-    <node id="9">
-      <data key="d0">green</data>
-      <data key="d1">14</data>
-    </node>
-    <node id="10">
-      <data key="d0">red</data>
-      <data key="d1">15</data>
-    </node>
-    <node id="11">
-      <data key="d0">blue</data>
-      <data key="d1">20</data>
-    </node>
-    <node id="12">
-      <data key="d0">blue</data>
-      <data key="d1">19</data>
-    </node>
-    <node id="13">
-      <data key="d0">yellow</data>
-      <data key="d1">17</data>
-    </node>
-    <node id="14">
-      <data key="d0">yellow</data>
-      <data key="d1">7</data>
-    </node>
-    <node id="15">
-      <data key="d0">red</data>
-      <data key="d1">8</data>
-    </node>
-    <node id="16">
-      <data key="d0">green</data>
-      <data key="d1">7</data>
-    </node>
-    <node id="17">
-      <data key="d0">red</data>
-      <data key="d1">12</data>
-    </node>
-    <node id="18">
-      <data key="d0">green</data>
-      <data key="d1">13</data>
-    </node>
-    <node id="19">
-      <data key="d0">green</data>
-      <data key="d1">8</data>
-    </node>
-    <node id="20">
-      <data key="d0">purple</data>
-      <data key="d1">7</data>
-    </node>
-    <node id="21">
-      <data key="d0">red</data>
-      <data key="d1">15</data>
-    </node>
-    <node id="22">
-      <data key="d0">green</data>
-      <data key="d1">10</data>
-    </node>
-    <node id="23">
-      <data key="d0">blue</data>
-      <data key="d1">5</data>
-    </node>
-    <node id="24">
-      <data key="d0">red</data>
-      <data key="d1">13</data>
-    </node>
-    <node id="25">
-      <data key="d0">blue</data>
-      <data key="d1">5</data>
-    </node>
-    <node id="26">
-      <data key="d0">yellow</data>
-      <data key="d1">12</data>
-    </node>
-    <node id="27">
-      <data key="d0">red</data>
-      <data key="d1">7</data>
-    </node>
-    <node id="28">
-      <data key="d0">yellow</data>
-      <data key="d1">8</data>
-    </node>
-    <node id="29">
-      <data key="d0">yellow</data>
-      <data key="d1">4</data>
-    </node>
-    <node id="30">
-      <data key="d0">blue</data>
-      <data key="d1">9</data>
-    </node>
-    <node id="31">
-      <data key="d0">blue</data>
-      <data key="d1">7</data>
-    </node>
-    <node id="32">
-      <data key="d0">green</data>
-      <data key="d1">8</data>
-    </node>
-    <node id="33">
-      <data key="d0">yellow</data>
-      <data key="d1">9</data>
-    </node>
-    <node id="34">
-      <data key="d0">green</data>
-      <data key="d1">5</data>
-    </node>
-    <node id="35">
-      <data key="d0">blue</data>
-      <data key="d1">8</data>
-    </node>
-    <node id="36">
-      <data key="d0">red</data>
-      <data key="d1">5</data>
-    </node>
-    <node id="37">
-      <data key="d0">blue</data>
-      <data key="d1">6</data>
-    </node>
-    <node id="38">
-      <data key="d0">blue</data>
-      <data key="d1">6</data>
-    </node>
-    <node id="39">
-      <data key="d0">green</data>
-      <data key="d1">7</data>
-    </node>
-    <node id="40">
-      <data key="d0">red</data>
-      <data key="d1">8</data>
-    </node>
-    <node id="41">
-      <data key="d0">red</data>
-      <data key="d1">5</data>
-    </node>
-    <node id="42">
-      <data key="d0">red</data>
-      <data key="d1">6</data>
-    </node>
-    <node id="43">
-      <data key="d0">yellow</data>
-      <data key="d1">4</data>
-    </node>
-    <node id="44">
-      <data key="d0">blue</data>
-      <data key="d1">5</data>
-    </node>
-    <node id="45">
-      <data key="d0">yellow</data>
-      <data key="d1">4</data>
-    </node>
-    <node id="46">
-      <data key="d0">green</data>
-      <data key="d1">9</data>
-    </node>
-    <node id="47">
-      <data key="d0">yellow</data>
-      <data key="d1">8</data>
-    </node>
-    <node id="48">
-      <data key="d0">blue</data>
-      <data key="d1">8</data>
-    </node>
-    <node id="49">
-      <data key="d0">purple</data>
-      <data key="d1">4</data>
-    </node>
-    <node id="50">
-      <data key="d0">purple</data>
-      <data key="d1">5</data>
-    </node>
-    <node id="51">
-      <data key="d0">green</data>
-      <data key="d1">6</data>
-    </node>
-    <node id="52">
-      <data key="d0">yellow</data>
-      <data key="d1">7</data>
-    </node>
-    <node id="53">
-      <data key="d0">blue</data>
-      <data key="d1">5</data>
-    </node>
-    <node id="54">
-      <data key="d0">yellow</data>
-      <data key="d1">6</data>
-    </node>
-    <node id="55">
-      <data key="d0">blue</data>
-      <data key="d1">4</data>
-    </node>
-    <node id="56">
-      <data key="d0">green</data>
-      <data key="d1">6</data>
-    </node>
-    <node id="57">
-      <data key="d0">green</data>
-      <data key="d1">5</data>
-    </node>
-    <node id="58">
-      <data key="d0">blue</data>
-      <data key="d1">5</data>
-    </node>
-    <node id="59">
-      <data key="d0">green</data>
-      <data key="d1">4</data>
-    </node>
-    <node id="60">
-      <data key="d0">blue</data>
-      <data key="d1">8</data>
-    </node>
-    <node id="61">
-      <data key="d0">blue</data>
-      <data key="d1">4</data>
-    </node>
-    <node id="62">
-      <data key="d0">blue</data>
-      <data key="d1">5</data>
-    </node>
-    <node id="63">
-      <data key="d0">green</data>
-      <data key="d1">5</data>
-    </node>
-    <node id="64">
-      <data key="d0">blue</data>
-      <data key="d1">4</data>
-    </node>
-    <node id="65">
-      <data key="d0">red</data>
-      <data key="d1">6</data>
-    </node>
-    <node id="66">
-      <data key="d0">yellow</data>
-      <data key="d1">5</data>
-    </node>
-    <node id="67">
-      <data key="d0">red</data>
-      <data key="d1">6</data>
-    </node>
-    <node id="68">
-      <data key="d0">red</data>
-      <data key="d1">5</data>
-    </node>
-    <node id="69">
-      <data key="d0">red</data>
-      <data key="d1">5</data>
-    </node>
-    <node id="70">
-      <data key="d0">purple</data>
-      <data key="d1">5</data>
-    </node>
-    <node id="71">
-      <data key="d0">red</data>
-      <data key="d1">4</data>
-    </node>
-    <node id="72">
-      <data key="d0">blue</data>
-      <data key="d1">4</data>
-    </node>
-    <node id="73">
-      <data key="d0">purple</data>
-      <data key="d1">5</data>
-    </node>
-    <node id="74">
-      <data key="d0">red</data>
-      <data key="d1">4</data>
-    </node>
-    <node id="75">
-      <data key="d0">red</data>
-      <data key="d1">4</data>
-    </node>
-    <node id="76">
-      <data key="d0">red</data>
-      <data key="d1">6</data>
-    </node>
-    <node id="77">
-      <data key="d0">red</data>
-      <data key="d1">4</data>
-    </node>
-    <node id="78">
-      <data key="d0">blue</data>
-      <data key="d1">5</data>
-    </node>
-    <node id="79">
-      <data key="d0">red</data>
-      <data key="d1">4</data>
-    </node>
-    <node id="80">
-      <data key="d0">red</data>
-      <data key="d1">4</data>
-    </node>
-    <node id="81">
-      <data key="d0">green</data>
-      <data key="d1">5</data>
-    </node>
-    <node id="82">
-      <data key="d0">blue</data>
-      <data key="d1">4</data>
-    </node>
-    <node id="83">
-      <data key="d0">blue</data>
-      <data key="d1">4</data>
-    </node>
-    <node id="84">
-      <data key="d0">blue</data>
-      <data key="d1">4</data>
-    </node>
-    <node id="85">
-      <data key="d0">blue</data>
-      <data key="d1">4</data>
-    </node>
-    <node id="86">
-      <data key="d0">blue</data>
-      <data key="d1">4</data>
-    </node>
-    <node id="87">
-      <data key="d0">green</data>
-      <data key="d1">4</data>
-    </node>
-    <node id="88">
-      <data key="d0">blue</data>
-      <data key="d1">4</data>
-    </node>
-    <node id="89">
-      <data key="d0">blue</data>
-      <data key="d1">4</data>
-    </node>
-    <node id="90">
-      <data key="d0">red</data>
-      <data key="d1">5</data>
-    </node>
-    <node id="91">
-      <data key="d0">purple</data>
-      <data key="d1">4</data>
-    </node>
-    <node id="92">
-      <data key="d0">blue</data>
-      <data key="d1">4</data>
-    </node>
-    <node id="93">
-      <data key="d0">blue</data>
-      <data key="d1">4</data>
-    </node>
-    <node id="94">
-      <data key="d0">yellow</data>
-      <data key="d1">4</data>
-    </node>
-    <node id="95">
-      <data key="d0">blue</data>
-      <data key="d1">5</data>
-    </node>
-    <node id="96">
-      <data key="d0">green</data>
-      <data key="d1">4</data>
-    </node>
-    <node id="97">
-      <data key="d0">blue</data>
-      <data key="d1">4</data>
-    </node>
-    <node id="98">
-      <data key="d0">green</data>
-      <data key="d1">4</data>
-    </node>
-    <node id="99">
-      <data key="d0">yellow</data>
-      <data key="d1">4</data>
-    </node>
-    <edge source="0" target="1" />
-    <edge source="0" target="2" />
-    <edge source="0" target="3" />
-    <edge source="0" target="4" />
-    <edge source="0" target="5" />
-    <edge source="0" target="6" />
-    <edge source="0" target="7" />
-    <edge source="0" target="9" />
-    <edge source="0" target="11" />
-    <edge source="0" target="12" />
-    <edge source="0" target="16" />
-    <edge source="0" target="18" />
-    <edge source="0" target="19" />
-    <edge source="0" target="20" />
-    <edge source="0" target="23" />
-    <edge source="0" target="26" />
-    <edge source="0" target="28" />
-    <edge source="0" target="30" />
-    <edge source="0" target="35" />
-    <edge source="0" target="37" />
-    <edge source="0" target="38" />
-    <edge source="0" target="44" />
-    <edge source="0" target="46" />
-    <edge source="0" target="51" />
-    <edge source="0" target="53" />
-    <edge source="0" target="55" />
-    <edge source="0" target="58" />
-    <edge source="0" target="61" />
-    <edge source="0" target="63" />
-    <edge source="0" target="73" />
-    <edge source="0" target="96" />
-    <edge source="0" target="98" />
-    <edge source="1" target="5" />
-    <edge source="1" target="6" />
-    <edge source="1" target="7" />
-    <edge source="1" target="8" />
-    <edge source="1" target="11" />
-    <edge source="1" target="12" />
-    <edge source="1" target="15" />
-    <edge source="1" target="17" />
-    <edge source="1" target="21" />
-    <edge source="1" target="22" />
-    <edge source="1" target="23" />
-    <edge source="1" target="24" />
-    <edge source="1" target="25" />
-    <edge source="1" target="38" />
-    <edge source="1" target="39" />
-    <edge source="1" target="42" />
-    <edge source="1" target="46" />
-    <edge source="1" target="48" />
-    <edge source="1" target="51" />
-    <edge source="1" target="56" />
-    <edge source="1" target="57" />
-    <edge source="1" target="74" />
-    <edge source="1" target="75" />
-    <edge source="1" target="87" />
-    <edge source="1" target="98" />
-    <edge source="3" target="5" />
-    <edge source="3" target="8" />
-    <edge source="3" target="9" />
-    <edge source="3" target="10" />
-    <edge source="3" target="31" />
-    <edge source="3" target="46" />
-    <edge source="3" target="51" />
-    <edge source="3" target="53" />
-    <edge source="3" target="58" />
-    <edge source="3" target="62" />
-    <edge source="3" target="65" />
-    <edge source="4" target="5" />
-    <edge source="4" target="6" />
-    <edge source="4" target="7" />
-    <edge source="4" target="19" />
-    <edge source="4" target="37" />
-    <edge source="4" target="39" />
-    <edge source="4" target="53" />
-    <edge source="4" target="79" />
-    <edge source="5" target="6" />
-    <edge source="5" target="7" />
-    <edge source="5" target="8" />
-    <edge source="5" target="9" />
-    <edge source="5" target="10" />
-    <edge source="5" target="13" />
-    <edge source="5" target="14" />
-    <edge source="5" target="15" />
-    <edge source="5" target="16" />
-    <edge source="5" target="17" />
-    <edge source="5" target="19" />
-    <edge source="5" target="22" />
-    <edge source="5" target="24" />
-    <edge source="5" target="26" />
-    <edge source="5" target="27" />
-    <edge source="5" target="28" />
-    <edge source="5" target="32" />
-    <edge source="5" target="34" />
-    <edge source="5" target="39" />
-    <edge source="5" target="40" />
-    <edge source="5" target="41" />
-    <edge source="5" target="63" />
-    <edge source="5" target="65" />
-    <edge source="5" target="67" />
-    <edge source="5" target="77" />
-    <edge source="5" target="90" />
-    <edge source="6" target="8" />
-    <edge source="6" target="10" />
-    <edge source="6" target="12" />
-    <edge source="6" target="17" />
-    <edge source="6" target="20" />
-    <edge source="6" target="28" />
-    <edge source="6" target="29" />
-    <edge source="6" target="30" />
-    <edge source="6" target="33" />
-    <edge source="6" target="36" />
-    <edge source="6" target="42" />
-    <edge source="6" target="45" />
-    <edge source="6" target="48" />
-    <edge source="6" target="50" />
-    <edge source="6" target="66" />
-    <edge source="6" target="70" />
-    <edge source="6" target="78" />
-    <edge source="6" target="79" />
-    <edge source="6" target="84" />
-    <edge source="6" target="85" />
-    <edge source="6" target="86" />
-    <edge source="6" target="91" />
-    <edge source="6" target="92" />
-    <edge source="6" target="93" />
-    <edge source="6" target="95" />
-    <edge source="6" target="99" />
-    <edge source="7" target="10" />
-    <edge source="7" target="13" />
-    <edge source="7" target="14" />
-    <edge source="7" target="15" />
-    <edge source="7" target="24" />
-    <edge source="7" target="26" />
-    <edge source="7" target="27" />
-    <edge source="7" target="29" />
-    <edge source="7" target="33" />
-    <edge source="7" target="36" />
-    <edge source="7" target="44" />
-    <edge source="7" target="58" />
-    <edge source="7" target="67" />
-    <edge source="7" target="72" />
-    <edge source="7" target="77" />
-    <edge source="7" target="88" />
-    <edge source="8" target="9" />
-    <edge source="8" target="11" />
-    <edge source="8" target="13" />
-    <edge source="8" target="22" />
-    <edge source="8" target="35" />
-    <edge source="8" target="39" />
-    <edge source="8" target="44" />
-    <edge source="8" target="57" />
-    <edge source="8" target="58" />
-    <edge source="8" target="66" />
-    <edge source="8" target="72" />
-    <edge source="8" target="87" />
-    <edge source="8" target="92" />
-    <edge source="9" target="14" />
-    <edge source="9" target="21" />
-    <edge source="9" target="27" />
-    <edge source="9" target="30" />
-    <edge source="9" target="42" />
-    <edge source="9" target="43" />
-    <edge source="9" target="52" />
-    <edge source="9" target="64" />
-    <edge source="9" target="90" />
-    <edge source="9" target="94" />
-    <edge source="10" target="11" />
-    <edge source="10" target="12" />
-    <edge source="10" target="14" />
-    <edge source="10" target="31" />
-    <edge source="10" target="35" />
-    <edge source="10" target="47" />
-    <edge source="10" target="50" />
-    <edge source="10" target="54" />
-    <edge source="10" target="59" />
-    <edge source="10" target="72" />
-    <edge source="10" target="99" />
-    <edge source="11" target="13" />
-    <edge source="11" target="15" />
-    <edge source="11" target="18" />
-    <edge source="11" target="20" />
-    <edge source="11" target="21" />
-    <edge source="11" target="29" />
-    <edge source="11" target="33" />
-    <edge source="11" target="34" />
-    <edge source="11" target="40" />
-    <edge source="11" target="45" />
-    <edge source="11" target="56" />
-    <edge source="11" target="59" />
-    <edge source="11" target="66" />
-    <edge source="11" target="71" />
-    <edge source="11" target="90" />
-    <edge source="11" target="98" />
-    <edge source="12" target="16" />
-    <edge source="12" target="18" />
-    <edge source="12" target="22" />
-    <edge source="12" target="24" />
-    <edge source="12" target="47" />
-    <edge source="12" target="49" />
-    <edge source="12" target="50" />
-    <edge source="12" target="52" />
-    <edge source="12" target="54" />
-    <edge source="12" target="70" />
-    <edge source="12" target="76" />
-    <edge source="12" target="79" />
-    <edge source="12" target="80" />
-    <edge source="12" target="87" />
-    <edge source="12" target="91" />
-    <edge source="13" target="16" />
-    <edge source="13" target="18" />
-    <edge source="13" target="20" />
-    <edge source="13" target="27" />
-    <edge source="13" target="41" />
-    <edge source="13" target="61" />
-    <edge source="13" target="62" />
-    <edge source="13" target="67" />
-    <edge source="13" target="68" />
-    <edge source="13" target="70" />
-    <edge source="13" target="72" />
-    <edge source="13" target="73" />
-    <edge source="13" target="84" />
-    <edge source="14" target="17" />
-    <edge source="14" target="82" />
-    <edge source="14" target="89" />
-    <edge source="15" target="29" />
-    <edge source="15" target="49" />
-    <edge source="15" target="56" />
-    <edge source="15" target="61" />
-    <edge source="16" target="21" />
-    <edge source="16" target="49" />
-    <edge source="16" target="60" />
-    <edge source="17" target="19" />
-    <edge source="17" target="32" />
-    <edge source="17" target="59" />
-    <edge source="17" target="61" />
-    <edge source="17" target="82" />
-    <edge source="17" target="91" />
-    <edge source="17" target="95" />
-    <edge source="17" target="96" />
-    <edge source="18" target="23" />
-    <edge source="18" target="31" />
-    <edge source="18" target="38" />
-    <edge source="18" target="43" />
-    <edge source="18" target="44" />
-    <edge source="18" target="55" />
-    <edge source="18" target="83" />
-    <edge source="18" target="90" />
-    <edge source="18" target="95" />
-    <edge source="19" target="54" />
-    <edge source="19" target="73" />
-    <edge source="19" target="77" />
-    <edge source="19" target="86" />
-    <edge source="20" target="25" />
-    <edge source="20" target="57" />
-    <edge source="20" target="80" />
-    <edge source="21" target="26" />
-    <edge source="21" target="31" />
-    <edge source="21" target="32" />
-    <edge source="21" target="33" />
-    <edge source="21" target="45" />
-    <edge source="21" target="47" />
-    <edge source="21" target="48" />
-    <edge source="21" target="51" />
-    <edge source="21" target="60" />
-    <edge source="21" target="64" />
-    <edge source="21" target="89" />
-    <edge source="22" target="23" />
-    <edge source="22" target="25" />
-    <edge source="22" target="38" />
-    <edge source="22" target="47" />
-    <edge source="22" target="76" />
-    <edge source="22" target="93" />
-    <edge source="23" target="36" />
-    <edge source="24" target="25" />
-    <edge source="24" target="30" />
-    <edge source="24" target="70" />
-    <edge source="24" target="78" />
-    <edge source="24" target="81" />
-    <edge source="24" target="84" />
-    <edge source="24" target="85" />
-    <edge source="24" target="93" />
-    <edge source="24" target="97" />
-    <edge source="25" target="42" />
-    <edge source="26" target="35" />
-    <edge source="26" target="37" />
-    <edge source="26" target="63" />
-    <edge source="26" target="71" />
-    <edge source="26" target="75" />
-    <edge source="26" target="86" />
-    <edge source="26" target="91" />
-    <edge source="26" target="96" />
-    <edge source="27" target="28" />
-    <edge source="27" target="52" />
-    <edge source="27" target="64" />
-    <edge source="28" target="46" />
-    <edge source="28" target="50" />
-    <edge source="28" target="55" />
-    <edge source="28" target="97" />
-    <edge source="30" target="34" />
-    <edge source="30" target="67" />
-    <edge source="30" target="75" />
-    <edge source="30" target="76" />
-    <edge source="30" target="80" />
-    <edge source="31" target="32" />
-    <edge source="31" target="34" />
-    <edge source="31" target="40" />
-    <edge source="32" target="36" />
-    <edge source="32" target="41" />
-    <edge source="32" target="52" />
-    <edge source="32" target="60" />
-    <edge source="33" target="37" />
-    <edge source="33" target="49" />
-    <edge source="33" target="53" />
-    <edge source="33" target="60" />
-    <edge source="33" target="76" />
-    <edge source="34" target="41" />
-    <edge source="35" target="43" />
-    <edge source="35" target="68" />
-    <edge source="35" target="71" />
-    <edge source="35" target="75" />
-    <edge source="36" target="88" />
-    <edge source="37" target="40" />
-    <edge source="37" target="69" />
-    <edge source="38" target="54" />
-    <edge source="38" target="79" />
-    <edge source="39" target="74" />
-    <edge source="39" target="83" />
-    <edge source="39" target="93" />
-    <edge source="40" target="43" />
-    <edge source="40" target="63" />
-    <edge source="40" target="83" />
-    <edge source="40" target="99" />
-    <edge source="41" target="45" />
-    <edge source="42" target="55" />
-    <edge source="42" target="94" />
-    <edge source="44" target="87" />
-    <edge source="46" target="48" />
-    <edge source="46" target="66" />
-    <edge source="46" target="71" />
-    <edge source="46" target="74" />
-    <edge source="46" target="92" />
-    <edge source="47" target="64" />
-    <edge source="47" target="69" />
-    <edge source="47" target="82" />
-    <edge source="47" target="88" />
-    <edge source="48" target="57" />
-    <edge source="48" target="59" />
-    <edge source="48" target="73" />
-    <edge source="48" target="81" />
-    <edge source="50" target="81" />
-    <edge source="51" target="68" />
-    <edge source="51" target="89" />
-    <edge source="52" target="62" />
-    <edge source="52" target="65" />
-    <edge source="52" target="74" />
-    <edge source="53" target="56" />
-    <edge source="54" target="78" />
-    <edge source="54" target="97" />
-    <edge source="56" target="62" />
-    <edge source="56" target="65" />
-    <edge source="57" target="88" />
-    <edge source="58" target="68" />
-    <edge source="60" target="69" />
-    <edge source="60" target="77" />
-    <edge source="60" target="80" />
-    <edge source="60" target="94" />
-    <edge source="62" target="69" />
-    <edge source="63" target="89" />
-    <edge source="65" target="95" />
-    <edge source="65" target="98" />
-    <edge source="66" target="85" />
-    <edge source="67" target="83" />
-    <edge source="67" target="86" />
-    <edge source="68" target="85" />
-    <edge source="69" target="82" />
-    <edge source="70" target="97" />
-    <edge source="73" target="94" />
-    <edge source="76" target="78" />
-    <edge source="76" target="81" />
-    <edge source="78" target="96" />
-    <edge source="81" target="84" />
-    <edge source="90" target="92" />
-    <edge source="95" target="99" />
-  </graph>
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns">
+    <key attr.name="SUID" attr.type="long" for="node" id="SUID"/>
+    <key attr.name="shared name" attr.type="string" for="node" id="shared name"/>
+    <key attr.name="name" attr.type="string" for="node" id="name"/>
+    <key attr.name="selected" attr.type="boolean" for="node" id="selected"/>
+    <key attr.name="color" attr.type="string" for="node" id="color"/>
+    <key attr.name="deg" attr.type="long" for="node" id="deg"/>
+    <key attr.name="SUID" attr.type="long" for="edge" id="SUID"/>
+    <key attr.name="shared name" attr.type="string" for="edge" id="shared name"/>
+    <key attr.name="shared interaction" attr.type="string" for="edge" id="shared interaction"/>
+    <key attr.name="name" attr.type="string" for="edge" id="name"/>
+    <key attr.name="selected" attr.type="boolean" for="edge" id="selected"/>
+    <key attr.name="interaction" attr.type="string" for="edge" id="interaction"/>
+    <key attr.name="SUID" attr.type="long" for="graph" id="SUID"/>
+    <key attr.name="shared name" attr.type="string" for="graph" id="shared name"/>
+    <key attr.name="name" attr.type="string" for="graph" id="name"/>
+    <key attr.name="selected" attr.type="boolean" for="graph" id="selected"/>
+    <key attr.name="__Annotations" attr.type="string" for="graph" id="__Annotations"/>
+    <graph edgedefault="directed" id="DSATURba100n,4m.graphml">
+        <node id="22148">
+            <data key="SUID">22148</data>
+            <data key="shared name">99</data>
+            <data key="name">99</data>
+            <data key="selected">false</data>
+            <data key="color">yellow</data>
+            <data key="deg">4</data>
+        </node>
+        <node id="22146">
+            <data key="SUID">22146</data>
+            <data key="shared name">98</data>
+            <data key="name">98</data>
+            <data key="selected">false</data>
+            <data key="color">green</data>
+            <data key="deg">4</data>
+        </node>
+        <node id="22144">
+            <data key="SUID">22144</data>
+            <data key="shared name">97</data>
+            <data key="name">97</data>
+            <data key="selected">false</data>
+            <data key="color">blue</data>
+            <data key="deg">4</data>
+        </node>
+        <node id="22142">
+            <data key="SUID">22142</data>
+            <data key="shared name">96</data>
+            <data key="name">96</data>
+            <data key="selected">false</data>
+            <data key="color">green</data>
+            <data key="deg">4</data>
+        </node>
+        <node id="22140">
+            <data key="SUID">22140</data>
+            <data key="shared name">95</data>
+            <data key="name">95</data>
+            <data key="selected">false</data>
+            <data key="color">blue</data>
+            <data key="deg">5</data>
+        </node>
+        <node id="22138">
+            <data key="SUID">22138</data>
+            <data key="shared name">94</data>
+            <data key="name">94</data>
+            <data key="selected">false</data>
+            <data key="color">yellow</data>
+            <data key="deg">4</data>
+        </node>
+        <node id="22136">
+            <data key="SUID">22136</data>
+            <data key="shared name">93</data>
+            <data key="name">93</data>
+            <data key="selected">false</data>
+            <data key="color">blue</data>
+            <data key="deg">4</data>
+        </node>
+        <node id="22134">
+            <data key="SUID">22134</data>
+            <data key="shared name">92</data>
+            <data key="name">92</data>
+            <data key="selected">false</data>
+            <data key="color">blue</data>
+            <data key="deg">4</data>
+        </node>
+        <node id="22132">
+            <data key="SUID">22132</data>
+            <data key="shared name">91</data>
+            <data key="name">91</data>
+            <data key="selected">false</data>
+            <data key="color">purple</data>
+            <data key="deg">4</data>
+        </node>
+        <node id="22130">
+            <data key="SUID">22130</data>
+            <data key="shared name">90</data>
+            <data key="name">90</data>
+            <data key="selected">false</data>
+            <data key="color">red</data>
+            <data key="deg">5</data>
+        </node>
+        <node id="22128">
+            <data key="SUID">22128</data>
+            <data key="shared name">89</data>
+            <data key="name">89</data>
+            <data key="selected">false</data>
+            <data key="color">blue</data>
+            <data key="deg">4</data>
+        </node>
+        <node id="22126">
+            <data key="SUID">22126</data>
+            <data key="shared name">88</data>
+            <data key="name">88</data>
+            <data key="selected">false</data>
+            <data key="color">blue</data>
+            <data key="deg">4</data>
+        </node>
+        <node id="22124">
+            <data key="SUID">22124</data>
+            <data key="shared name">87</data>
+            <data key="name">87</data>
+            <data key="selected">false</data>
+            <data key="color">green</data>
+            <data key="deg">4</data>
+        </node>
+        <node id="22122">
+            <data key="SUID">22122</data>
+            <data key="shared name">86</data>
+            <data key="name">86</data>
+            <data key="selected">false</data>
+            <data key="color">blue</data>
+            <data key="deg">4</data>
+        </node>
+        <node id="22120">
+            <data key="SUID">22120</data>
+            <data key="shared name">85</data>
+            <data key="name">85</data>
+            <data key="selected">false</data>
+            <data key="color">blue</data>
+            <data key="deg">4</data>
+        </node>
+        <node id="22118">
+            <data key="SUID">22118</data>
+            <data key="shared name">84</data>
+            <data key="name">84</data>
+            <data key="selected">false</data>
+            <data key="color">blue</data>
+            <data key="deg">4</data>
+        </node>
+        <node id="22116">
+            <data key="SUID">22116</data>
+            <data key="shared name">83</data>
+            <data key="name">83</data>
+            <data key="selected">false</data>
+            <data key="color">blue</data>
+            <data key="deg">4</data>
+        </node>
+        <node id="22114">
+            <data key="SUID">22114</data>
+            <data key="shared name">82</data>
+            <data key="name">82</data>
+            <data key="selected">false</data>
+            <data key="color">blue</data>
+            <data key="deg">4</data>
+        </node>
+        <node id="22112">
+            <data key="SUID">22112</data>
+            <data key="shared name">81</data>
+            <data key="name">81</data>
+            <data key="selected">false</data>
+            <data key="color">green</data>
+            <data key="deg">5</data>
+        </node>
+        <node id="22110">
+            <data key="SUID">22110</data>
+            <data key="shared name">80</data>
+            <data key="name">80</data>
+            <data key="selected">false</data>
+            <data key="color">red</data>
+            <data key="deg">4</data>
+        </node>
+        <node id="22108">
+            <data key="SUID">22108</data>
+            <data key="shared name">79</data>
+            <data key="name">79</data>
+            <data key="selected">false</data>
+            <data key="color">red</data>
+            <data key="deg">4</data>
+        </node>
+        <node id="22106">
+            <data key="SUID">22106</data>
+            <data key="shared name">78</data>
+            <data key="name">78</data>
+            <data key="selected">false</data>
+            <data key="color">blue</data>
+            <data key="deg">5</data>
+        </node>
+        <node id="22104">
+            <data key="SUID">22104</data>
+            <data key="shared name">77</data>
+            <data key="name">77</data>
+            <data key="selected">false</data>
+            <data key="color">red</data>
+            <data key="deg">4</data>
+        </node>
+        <node id="22102">
+            <data key="SUID">22102</data>
+            <data key="shared name">76</data>
+            <data key="name">76</data>
+            <data key="selected">true</data>
+            <data key="color">red</data>
+            <data key="deg">6</data>
+        </node>
+        <node id="22100">
+            <data key="SUID">22100</data>
+            <data key="shared name">75</data>
+            <data key="name">75</data>
+            <data key="selected">false</data>
+            <data key="color">red</data>
+            <data key="deg">4</data>
+        </node>
+        <node id="22098">
+            <data key="SUID">22098</data>
+            <data key="shared name">74</data>
+            <data key="name">74</data>
+            <data key="selected">false</data>
+            <data key="color">red</data>
+            <data key="deg">4</data>
+        </node>
+        <node id="22096">
+            <data key="SUID">22096</data>
+            <data key="shared name">73</data>
+            <data key="name">73</data>
+            <data key="selected">false</data>
+            <data key="color">purple</data>
+            <data key="deg">5</data>
+        </node>
+        <node id="22094">
+            <data key="SUID">22094</data>
+            <data key="shared name">72</data>
+            <data key="name">72</data>
+            <data key="selected">false</data>
+            <data key="color">blue</data>
+            <data key="deg">4</data>
+        </node>
+        <node id="22092">
+            <data key="SUID">22092</data>
+            <data key="shared name">71</data>
+            <data key="name">71</data>
+            <data key="selected">false</data>
+            <data key="color">red</data>
+            <data key="deg">4</data>
+        </node>
+        <node id="22090">
+            <data key="SUID">22090</data>
+            <data key="shared name">70</data>
+            <data key="name">70</data>
+            <data key="selected">false</data>
+            <data key="color">purple</data>
+            <data key="deg">5</data>
+        </node>
+        <node id="22088">
+            <data key="SUID">22088</data>
+            <data key="shared name">69</data>
+            <data key="name">69</data>
+            <data key="selected">false</data>
+            <data key="color">red</data>
+            <data key="deg">5</data>
+        </node>
+        <node id="22086">
+            <data key="SUID">22086</data>
+            <data key="shared name">68</data>
+            <data key="name">68</data>
+            <data key="selected">false</data>
+            <data key="color">red</data>
+            <data key="deg">5</data>
+        </node>
+        <node id="22084">
+            <data key="SUID">22084</data>
+            <data key="shared name">67</data>
+            <data key="name">67</data>
+            <data key="selected">false</data>
+            <data key="color">red</data>
+            <data key="deg">6</data>
+        </node>
+        <node id="22082">
+            <data key="SUID">22082</data>
+            <data key="shared name">66</data>
+            <data key="name">66</data>
+            <data key="selected">false</data>
+            <data key="color">yellow</data>
+            <data key="deg">5</data>
+        </node>
+        <node id="22080">
+            <data key="SUID">22080</data>
+            <data key="shared name">65</data>
+            <data key="name">65</data>
+            <data key="selected">false</data>
+            <data key="color">red</data>
+            <data key="deg">6</data>
+        </node>
+        <node id="22078">
+            <data key="SUID">22078</data>
+            <data key="shared name">64</data>
+            <data key="name">64</data>
+            <data key="selected">false</data>
+            <data key="color">blue</data>
+            <data key="deg">4</data>
+        </node>
+        <node id="22076">
+            <data key="SUID">22076</data>
+            <data key="shared name">63</data>
+            <data key="name">63</data>
+            <data key="selected">false</data>
+            <data key="color">green</data>
+            <data key="deg">5</data>
+        </node>
+        <node id="22074">
+            <data key="SUID">22074</data>
+            <data key="shared name">62</data>
+            <data key="name">62</data>
+            <data key="selected">false</data>
+            <data key="color">blue</data>
+            <data key="deg">5</data>
+        </node>
+        <node id="22072">
+            <data key="SUID">22072</data>
+            <data key="shared name">61</data>
+            <data key="name">61</data>
+            <data key="selected">false</data>
+            <data key="color">blue</data>
+            <data key="deg">4</data>
+        </node>
+        <node id="22070">
+            <data key="SUID">22070</data>
+            <data key="shared name">60</data>
+            <data key="name">60</data>
+            <data key="selected">false</data>
+            <data key="color">blue</data>
+            <data key="deg">8</data>
+        </node>
+        <node id="22068">
+            <data key="SUID">22068</data>
+            <data key="shared name">59</data>
+            <data key="name">59</data>
+            <data key="selected">false</data>
+            <data key="color">green</data>
+            <data key="deg">4</data>
+        </node>
+        <node id="22066">
+            <data key="SUID">22066</data>
+            <data key="shared name">58</data>
+            <data key="name">58</data>
+            <data key="selected">false</data>
+            <data key="color">blue</data>
+            <data key="deg">5</data>
+        </node>
+        <node id="22064">
+            <data key="SUID">22064</data>
+            <data key="shared name">57</data>
+            <data key="name">57</data>
+            <data key="selected">false</data>
+            <data key="color">green</data>
+            <data key="deg">5</data>
+        </node>
+        <node id="22062">
+            <data key="SUID">22062</data>
+            <data key="shared name">56</data>
+            <data key="name">56</data>
+            <data key="selected">false</data>
+            <data key="color">green</data>
+            <data key="deg">6</data>
+        </node>
+        <node id="22060">
+            <data key="SUID">22060</data>
+            <data key="shared name">55</data>
+            <data key="name">55</data>
+            <data key="selected">false</data>
+            <data key="color">blue</data>
+            <data key="deg">4</data>
+        </node>
+        <node id="22058">
+            <data key="SUID">22058</data>
+            <data key="shared name">54</data>
+            <data key="name">54</data>
+            <data key="selected">false</data>
+            <data key="color">yellow</data>
+            <data key="deg">6</data>
+        </node>
+        <node id="22056">
+            <data key="SUID">22056</data>
+            <data key="shared name">53</data>
+            <data key="name">53</data>
+            <data key="selected">false</data>
+            <data key="color">blue</data>
+            <data key="deg">5</data>
+        </node>
+        <node id="22054">
+            <data key="SUID">22054</data>
+            <data key="shared name">52</data>
+            <data key="name">52</data>
+            <data key="selected">false</data>
+            <data key="color">yellow</data>
+            <data key="deg">7</data>
+        </node>
+        <node id="22052">
+            <data key="SUID">22052</data>
+            <data key="shared name">51</data>
+            <data key="name">51</data>
+            <data key="selected">false</data>
+            <data key="color">green</data>
+            <data key="deg">6</data>
+        </node>
+        <node id="22050">
+            <data key="SUID">22050</data>
+            <data key="shared name">50</data>
+            <data key="name">50</data>
+            <data key="selected">false</data>
+            <data key="color">purple</data>
+            <data key="deg">5</data>
+        </node>
+        <node id="22048">
+            <data key="SUID">22048</data>
+            <data key="shared name">49</data>
+            <data key="name">49</data>
+            <data key="selected">false</data>
+            <data key="color">purple</data>
+            <data key="deg">4</data>
+        </node>
+        <node id="22046">
+            <data key="SUID">22046</data>
+            <data key="shared name">48</data>
+            <data key="name">48</data>
+            <data key="selected">false</data>
+            <data key="color">blue</data>
+            <data key="deg">8</data>
+        </node>
+        <node id="22044">
+            <data key="SUID">22044</data>
+            <data key="shared name">47</data>
+            <data key="name">47</data>
+            <data key="selected">false</data>
+            <data key="color">yellow</data>
+            <data key="deg">8</data>
+        </node>
+        <node id="22042">
+            <data key="SUID">22042</data>
+            <data key="shared name">46</data>
+            <data key="name">46</data>
+            <data key="selected">false</data>
+            <data key="color">green</data>
+            <data key="deg">9</data>
+        </node>
+        <node id="22040">
+            <data key="SUID">22040</data>
+            <data key="shared name">45</data>
+            <data key="name">45</data>
+            <data key="selected">false</data>
+            <data key="color">yellow</data>
+            <data key="deg">4</data>
+        </node>
+        <node id="22038">
+            <data key="SUID">22038</data>
+            <data key="shared name">44</data>
+            <data key="name">44</data>
+            <data key="selected">false</data>
+            <data key="color">blue</data>
+            <data key="deg">5</data>
+        </node>
+        <node id="22036">
+            <data key="SUID">22036</data>
+            <data key="shared name">43</data>
+            <data key="name">43</data>
+            <data key="selected">false</data>
+            <data key="color">yellow</data>
+            <data key="deg">4</data>
+        </node>
+        <node id="22034">
+            <data key="SUID">22034</data>
+            <data key="shared name">42</data>
+            <data key="name">42</data>
+            <data key="selected">false</data>
+            <data key="color">red</data>
+            <data key="deg">6</data>
+        </node>
+        <node id="22032">
+            <data key="SUID">22032</data>
+            <data key="shared name">41</data>
+            <data key="name">41</data>
+            <data key="selected">false</data>
+            <data key="color">red</data>
+            <data key="deg">5</data>
+        </node>
+        <node id="22030">
+            <data key="SUID">22030</data>
+            <data key="shared name">40</data>
+            <data key="name">40</data>
+            <data key="selected">false</data>
+            <data key="color">red</data>
+            <data key="deg">8</data>
+        </node>
+        <node id="22028">
+            <data key="SUID">22028</data>
+            <data key="shared name">39</data>
+            <data key="name">39</data>
+            <data key="selected">false</data>
+            <data key="color">green</data>
+            <data key="deg">7</data>
+        </node>
+        <node id="22026">
+            <data key="SUID">22026</data>
+            <data key="shared name">38</data>
+            <data key="name">38</data>
+            <data key="selected">false</data>
+            <data key="color">blue</data>
+            <data key="deg">6</data>
+        </node>
+        <node id="22024">
+            <data key="SUID">22024</data>
+            <data key="shared name">37</data>
+            <data key="name">37</data>
+            <data key="selected">false</data>
+            <data key="color">blue</data>
+            <data key="deg">6</data>
+        </node>
+        <node id="22022">
+            <data key="SUID">22022</data>
+            <data key="shared name">36</data>
+            <data key="name">36</data>
+            <data key="selected">false</data>
+            <data key="color">red</data>
+            <data key="deg">5</data>
+        </node>
+        <node id="22020">
+            <data key="SUID">22020</data>
+            <data key="shared name">35</data>
+            <data key="name">35</data>
+            <data key="selected">false</data>
+            <data key="color">blue</data>
+            <data key="deg">8</data>
+        </node>
+        <node id="22018">
+            <data key="SUID">22018</data>
+            <data key="shared name">34</data>
+            <data key="name">34</data>
+            <data key="selected">false</data>
+            <data key="color">green</data>
+            <data key="deg">5</data>
+        </node>
+        <node id="22016">
+            <data key="SUID">22016</data>
+            <data key="shared name">33</data>
+            <data key="name">33</data>
+            <data key="selected">false</data>
+            <data key="color">yellow</data>
+            <data key="deg">9</data>
+        </node>
+        <node id="22014">
+            <data key="SUID">22014</data>
+            <data key="shared name">32</data>
+            <data key="name">32</data>
+            <data key="selected">false</data>
+            <data key="color">green</data>
+            <data key="deg">8</data>
+        </node>
+        <node id="22012">
+            <data key="SUID">22012</data>
+            <data key="shared name">31</data>
+            <data key="name">31</data>
+            <data key="selected">false</data>
+            <data key="color">blue</data>
+            <data key="deg">7</data>
+        </node>
+        <node id="22010">
+            <data key="SUID">22010</data>
+            <data key="shared name">30</data>
+            <data key="name">30</data>
+            <data key="selected">false</data>
+            <data key="color">blue</data>
+            <data key="deg">9</data>
+        </node>
+        <node id="22008">
+            <data key="SUID">22008</data>
+            <data key="shared name">29</data>
+            <data key="name">29</data>
+            <data key="selected">false</data>
+            <data key="color">yellow</data>
+            <data key="deg">4</data>
+        </node>
+        <node id="22006">
+            <data key="SUID">22006</data>
+            <data key="shared name">28</data>
+            <data key="name">28</data>
+            <data key="selected">false</data>
+            <data key="color">yellow</data>
+            <data key="deg">8</data>
+        </node>
+        <node id="22004">
+            <data key="SUID">22004</data>
+            <data key="shared name">27</data>
+            <data key="name">27</data>
+            <data key="selected">false</data>
+            <data key="color">red</data>
+            <data key="deg">7</data>
+        </node>
+        <node id="22002">
+            <data key="SUID">22002</data>
+            <data key="shared name">26</data>
+            <data key="name">26</data>
+            <data key="selected">false</data>
+            <data key="color">yellow</data>
+            <data key="deg">12</data>
+        </node>
+        <node id="22000">
+            <data key="SUID">22000</data>
+            <data key="shared name">25</data>
+            <data key="name">25</data>
+            <data key="selected">false</data>
+            <data key="color">blue</data>
+            <data key="deg">5</data>
+        </node>
+        <node id="21998">
+            <data key="SUID">21998</data>
+            <data key="shared name">24</data>
+            <data key="name">24</data>
+            <data key="selected">false</data>
+            <data key="color">red</data>
+            <data key="deg">13</data>
+        </node>
+        <node id="21996">
+            <data key="SUID">21996</data>
+            <data key="shared name">23</data>
+            <data key="name">23</data>
+            <data key="selected">false</data>
+            <data key="color">blue</data>
+            <data key="deg">5</data>
+        </node>
+        <node id="21994">
+            <data key="SUID">21994</data>
+            <data key="shared name">22</data>
+            <data key="name">22</data>
+            <data key="selected">false</data>
+            <data key="color">green</data>
+            <data key="deg">10</data>
+        </node>
+        <node id="21992">
+            <data key="SUID">21992</data>
+            <data key="shared name">21</data>
+            <data key="name">21</data>
+            <data key="selected">false</data>
+            <data key="color">red</data>
+            <data key="deg">15</data>
+        </node>
+        <node id="21990">
+            <data key="SUID">21990</data>
+            <data key="shared name">20</data>
+            <data key="name">20</data>
+            <data key="selected">false</data>
+            <data key="color">purple</data>
+            <data key="deg">7</data>
+        </node>
+        <node id="21988">
+            <data key="SUID">21988</data>
+            <data key="shared name">19</data>
+            <data key="name">19</data>
+            <data key="selected">false</data>
+            <data key="color">green</data>
+            <data key="deg">8</data>
+        </node>
+        <node id="21986">
+            <data key="SUID">21986</data>
+            <data key="shared name">18</data>
+            <data key="name">18</data>
+            <data key="selected">false</data>
+            <data key="color">green</data>
+            <data key="deg">13</data>
+        </node>
+        <node id="21984">
+            <data key="SUID">21984</data>
+            <data key="shared name">17</data>
+            <data key="name">17</data>
+            <data key="selected">false</data>
+            <data key="color">red</data>
+            <data key="deg">12</data>
+        </node>
+        <node id="21982">
+            <data key="SUID">21982</data>
+            <data key="shared name">16</data>
+            <data key="name">16</data>
+            <data key="selected">false</data>
+            <data key="color">green</data>
+            <data key="deg">7</data>
+        </node>
+        <node id="21980">
+            <data key="SUID">21980</data>
+            <data key="shared name">15</data>
+            <data key="name">15</data>
+            <data key="selected">false</data>
+            <data key="color">red</data>
+            <data key="deg">8</data>
+        </node>
+        <node id="21978">
+            <data key="SUID">21978</data>
+            <data key="shared name">14</data>
+            <data key="name">14</data>
+            <data key="selected">false</data>
+            <data key="color">yellow</data>
+            <data key="deg">7</data>
+        </node>
+        <node id="21976">
+            <data key="SUID">21976</data>
+            <data key="shared name">13</data>
+            <data key="name">13</data>
+            <data key="selected">false</data>
+            <data key="color">yellow</data>
+            <data key="deg">17</data>
+        </node>
+        <node id="21974">
+            <data key="SUID">21974</data>
+            <data key="shared name">12</data>
+            <data key="name">12</data>
+            <data key="selected">false</data>
+            <data key="color">blue</data>
+            <data key="deg">19</data>
+        </node>
+        <node id="21972">
+            <data key="SUID">21972</data>
+            <data key="shared name">11</data>
+            <data key="name">11</data>
+            <data key="selected">false</data>
+            <data key="color">blue</data>
+            <data key="deg">20</data>
+        </node>
+        <node id="21970">
+            <data key="SUID">21970</data>
+            <data key="shared name">10</data>
+            <data key="name">10</data>
+            <data key="selected">false</data>
+            <data key="color">red</data>
+            <data key="deg">15</data>
+        </node>
+        <node id="21968">
+            <data key="SUID">21968</data>
+            <data key="shared name">9</data>
+            <data key="name">9</data>
+            <data key="selected">false</data>
+            <data key="color">green</data>
+            <data key="deg">14</data>
+        </node>
+        <node id="21966">
+            <data key="SUID">21966</data>
+            <data key="shared name">8</data>
+            <data key="name">8</data>
+            <data key="selected">false</data>
+            <data key="color">red</data>
+            <data key="deg">17</data>
+        </node>
+        <node id="21964">
+            <data key="SUID">21964</data>
+            <data key="shared name">7</data>
+            <data key="name">7</data>
+            <data key="selected">false</data>
+            <data key="color">green</data>
+            <data key="deg">20</data>
+        </node>
+        <node id="21962">
+            <data key="SUID">21962</data>
+            <data key="shared name">6</data>
+            <data key="name">6</data>
+            <data key="selected">false</data>
+            <data key="color">green</data>
+            <data key="deg">30</data>
+        </node>
+        <node id="21960">
+            <data key="SUID">21960</data>
+            <data key="shared name">5</data>
+            <data key="name">5</data>
+            <data key="selected">false</data>
+            <data key="color">blue</data>
+            <data key="deg">30</data>
+        </node>
+        <node id="21958">
+            <data key="SUID">21958</data>
+            <data key="shared name">4</data>
+            <data key="name">4</data>
+            <data key="selected">false</data>
+            <data key="color">yellow</data>
+            <data key="deg">9</data>
+        </node>
+        <node id="21956">
+            <data key="SUID">21956</data>
+            <data key="shared name">3</data>
+            <data key="name">3</data>
+            <data key="selected">false</data>
+            <data key="color">yellow</data>
+            <data key="deg">12</data>
+        </node>
+        <node id="21954">
+            <data key="SUID">21954</data>
+            <data key="shared name">2</data>
+            <data key="name">2</data>
+            <data key="selected">false</data>
+            <data key="color">blue</data>
+            <data key="deg">1</data>
+        </node>
+        <node id="21952">
+            <data key="SUID">21952</data>
+            <data key="shared name">1</data>
+            <data key="name">1</data>
+            <data key="selected">false</data>
+            <data key="color">yellow</data>
+            <data key="deg">26</data>
+        </node>
+        <node id="21950">
+            <data key="SUID">21950</data>
+            <data key="shared name">0</data>
+            <data key="name">0</data>
+            <data key="selected">false</data>
+            <data key="color">red</data>
+            <data key="deg">32</data>
+        </node>
+        <edge source="22140" target="22148">
+            <data key="SUID">22916</data>
+            <data key="shared name">95 (-) 99</data>
+            <data key="shared interaction">-</data>
+            <data key="name">95 (-) 99</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="22130" target="22134">
+            <data key="SUID">22914</data>
+            <data key="shared name">90 (-) 92</data>
+            <data key="shared interaction">-</data>
+            <data key="name">90 (-) 92</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="22112" target="22118">
+            <data key="SUID">22912</data>
+            <data key="shared name">81 (-) 84</data>
+            <data key="shared interaction">-</data>
+            <data key="name">81 (-) 84</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="22106" target="22142">
+            <data key="SUID">22910</data>
+            <data key="shared name">78 (-) 96</data>
+            <data key="shared interaction">-</data>
+            <data key="name">78 (-) 96</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="22102" target="22112">
+            <data key="SUID">22908</data>
+            <data key="shared name">76 (-) 81</data>
+            <data key="shared interaction">-</data>
+            <data key="name">76 (-) 81</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="22102" target="22106">
+            <data key="SUID">22906</data>
+            <data key="shared name">76 (-) 78</data>
+            <data key="shared interaction">-</data>
+            <data key="name">76 (-) 78</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="22096" target="22138">
+            <data key="SUID">22904</data>
+            <data key="shared name">73 (-) 94</data>
+            <data key="shared interaction">-</data>
+            <data key="name">73 (-) 94</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="22090" target="22144">
+            <data key="SUID">22902</data>
+            <data key="shared name">70 (-) 97</data>
+            <data key="shared interaction">-</data>
+            <data key="name">70 (-) 97</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="22088" target="22114">
+            <data key="SUID">22900</data>
+            <data key="shared name">69 (-) 82</data>
+            <data key="shared interaction">-</data>
+            <data key="name">69 (-) 82</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="22086" target="22120">
+            <data key="SUID">22898</data>
+            <data key="shared name">68 (-) 85</data>
+            <data key="shared interaction">-</data>
+            <data key="name">68 (-) 85</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="22084" target="22122">
+            <data key="SUID">22896</data>
+            <data key="shared name">67 (-) 86</data>
+            <data key="shared interaction">-</data>
+            <data key="name">67 (-) 86</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="22084" target="22116">
+            <data key="SUID">22894</data>
+            <data key="shared name">67 (-) 83</data>
+            <data key="shared interaction">-</data>
+            <data key="name">67 (-) 83</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="22082" target="22120">
+            <data key="SUID">22892</data>
+            <data key="shared name">66 (-) 85</data>
+            <data key="shared interaction">-</data>
+            <data key="name">66 (-) 85</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="22080" target="22146">
+            <data key="SUID">22890</data>
+            <data key="shared name">65 (-) 98</data>
+            <data key="shared interaction">-</data>
+            <data key="name">65 (-) 98</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="22080" target="22140">
+            <data key="SUID">22888</data>
+            <data key="shared name">65 (-) 95</data>
+            <data key="shared interaction">-</data>
+            <data key="name">65 (-) 95</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="22076" target="22128">
+            <data key="SUID">22886</data>
+            <data key="shared name">63 (-) 89</data>
+            <data key="shared interaction">-</data>
+            <data key="name">63 (-) 89</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="22074" target="22088">
+            <data key="SUID">22884</data>
+            <data key="shared name">62 (-) 69</data>
+            <data key="shared interaction">-</data>
+            <data key="name">62 (-) 69</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="22070" target="22138">
+            <data key="SUID">22882</data>
+            <data key="shared name">60 (-) 94</data>
+            <data key="shared interaction">-</data>
+            <data key="name">60 (-) 94</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="22070" target="22110">
+            <data key="SUID">22880</data>
+            <data key="shared name">60 (-) 80</data>
+            <data key="shared interaction">-</data>
+            <data key="name">60 (-) 80</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="22070" target="22104">
+            <data key="SUID">22878</data>
+            <data key="shared name">60 (-) 77</data>
+            <data key="shared interaction">-</data>
+            <data key="name">60 (-) 77</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="22070" target="22088">
+            <data key="SUID">22876</data>
+            <data key="shared name">60 (-) 69</data>
+            <data key="shared interaction">-</data>
+            <data key="name">60 (-) 69</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="22066" target="22086">
+            <data key="SUID">22874</data>
+            <data key="shared name">58 (-) 68</data>
+            <data key="shared interaction">-</data>
+            <data key="name">58 (-) 68</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="22064" target="22126">
+            <data key="SUID">22872</data>
+            <data key="shared name">57 (-) 88</data>
+            <data key="shared interaction">-</data>
+            <data key="name">57 (-) 88</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="22062" target="22080">
+            <data key="SUID">22870</data>
+            <data key="shared name">56 (-) 65</data>
+            <data key="shared interaction">-</data>
+            <data key="name">56 (-) 65</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="22062" target="22074">
+            <data key="SUID">22868</data>
+            <data key="shared name">56 (-) 62</data>
+            <data key="shared interaction">-</data>
+            <data key="name">56 (-) 62</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="22058" target="22144">
+            <data key="SUID">22866</data>
+            <data key="shared name">54 (-) 97</data>
+            <data key="shared interaction">-</data>
+            <data key="name">54 (-) 97</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="22058" target="22106">
+            <data key="SUID">22864</data>
+            <data key="shared name">54 (-) 78</data>
+            <data key="shared interaction">-</data>
+            <data key="name">54 (-) 78</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="22056" target="22062">
+            <data key="SUID">22862</data>
+            <data key="shared name">53 (-) 56</data>
+            <data key="shared interaction">-</data>
+            <data key="name">53 (-) 56</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="22054" target="22098">
+            <data key="SUID">22860</data>
+            <data key="shared name">52 (-) 74</data>
+            <data key="shared interaction">-</data>
+            <data key="name">52 (-) 74</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="22054" target="22080">
+            <data key="SUID">22858</data>
+            <data key="shared name">52 (-) 65</data>
+            <data key="shared interaction">-</data>
+            <data key="name">52 (-) 65</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="22054" target="22074">
+            <data key="SUID">22856</data>
+            <data key="shared name">52 (-) 62</data>
+            <data key="shared interaction">-</data>
+            <data key="name">52 (-) 62</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="22052" target="22128">
+            <data key="SUID">22854</data>
+            <data key="shared name">51 (-) 89</data>
+            <data key="shared interaction">-</data>
+            <data key="name">51 (-) 89</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="22052" target="22086">
+            <data key="SUID">22852</data>
+            <data key="shared name">51 (-) 68</data>
+            <data key="shared interaction">-</data>
+            <data key="name">51 (-) 68</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="22050" target="22112">
+            <data key="SUID">22850</data>
+            <data key="shared name">50 (-) 81</data>
+            <data key="shared interaction">-</data>
+            <data key="name">50 (-) 81</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="22046" target="22112">
+            <data key="SUID">22848</data>
+            <data key="shared name">48 (-) 81</data>
+            <data key="shared interaction">-</data>
+            <data key="name">48 (-) 81</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="22046" target="22096">
+            <data key="SUID">22846</data>
+            <data key="shared name">48 (-) 73</data>
+            <data key="shared interaction">-</data>
+            <data key="name">48 (-) 73</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="22046" target="22068">
+            <data key="SUID">22844</data>
+            <data key="shared name">48 (-) 59</data>
+            <data key="shared interaction">-</data>
+            <data key="name">48 (-) 59</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="22046" target="22064">
+            <data key="SUID">22842</data>
+            <data key="shared name">48 (-) 57</data>
+            <data key="shared interaction">-</data>
+            <data key="name">48 (-) 57</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="22044" target="22126">
+            <data key="SUID">22840</data>
+            <data key="shared name">47 (-) 88</data>
+            <data key="shared interaction">-</data>
+            <data key="name">47 (-) 88</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="22044" target="22114">
+            <data key="SUID">22838</data>
+            <data key="shared name">47 (-) 82</data>
+            <data key="shared interaction">-</data>
+            <data key="name">47 (-) 82</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="22044" target="22088">
+            <data key="SUID">22836</data>
+            <data key="shared name">47 (-) 69</data>
+            <data key="shared interaction">-</data>
+            <data key="name">47 (-) 69</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="22044" target="22078">
+            <data key="SUID">22834</data>
+            <data key="shared name">47 (-) 64</data>
+            <data key="shared interaction">-</data>
+            <data key="name">47 (-) 64</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="22042" target="22134">
+            <data key="SUID">22832</data>
+            <data key="shared name">46 (-) 92</data>
+            <data key="shared interaction">-</data>
+            <data key="name">46 (-) 92</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="22042" target="22098">
+            <data key="SUID">22830</data>
+            <data key="shared name">46 (-) 74</data>
+            <data key="shared interaction">-</data>
+            <data key="name">46 (-) 74</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="22042" target="22092">
+            <data key="SUID">22828</data>
+            <data key="shared name">46 (-) 71</data>
+            <data key="shared interaction">-</data>
+            <data key="name">46 (-) 71</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="22042" target="22082">
+            <data key="SUID">22826</data>
+            <data key="shared name">46 (-) 66</data>
+            <data key="shared interaction">-</data>
+            <data key="name">46 (-) 66</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="22042" target="22046">
+            <data key="SUID">22824</data>
+            <data key="shared name">46 (-) 48</data>
+            <data key="shared interaction">-</data>
+            <data key="name">46 (-) 48</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="22038" target="22124">
+            <data key="SUID">22822</data>
+            <data key="shared name">44 (-) 87</data>
+            <data key="shared interaction">-</data>
+            <data key="name">44 (-) 87</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="22034" target="22138">
+            <data key="SUID">22820</data>
+            <data key="shared name">42 (-) 94</data>
+            <data key="shared interaction">-</data>
+            <data key="name">42 (-) 94</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="22034" target="22060">
+            <data key="SUID">22818</data>
+            <data key="shared name">42 (-) 55</data>
+            <data key="shared interaction">-</data>
+            <data key="name">42 (-) 55</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="22032" target="22040">
+            <data key="SUID">22816</data>
+            <data key="shared name">41 (-) 45</data>
+            <data key="shared interaction">-</data>
+            <data key="name">41 (-) 45</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="22030" target="22148">
+            <data key="SUID">22814</data>
+            <data key="shared name">40 (-) 99</data>
+            <data key="shared interaction">-</data>
+            <data key="name">40 (-) 99</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="22030" target="22116">
+            <data key="SUID">22812</data>
+            <data key="shared name">40 (-) 83</data>
+            <data key="shared interaction">-</data>
+            <data key="name">40 (-) 83</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="22030" target="22076">
+            <data key="SUID">22810</data>
+            <data key="shared name">40 (-) 63</data>
+            <data key="shared interaction">-</data>
+            <data key="name">40 (-) 63</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="22030" target="22036">
+            <data key="SUID">22808</data>
+            <data key="shared name">40 (-) 43</data>
+            <data key="shared interaction">-</data>
+            <data key="name">40 (-) 43</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="22028" target="22136">
+            <data key="SUID">22806</data>
+            <data key="shared name">39 (-) 93</data>
+            <data key="shared interaction">-</data>
+            <data key="name">39 (-) 93</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="22028" target="22116">
+            <data key="SUID">22804</data>
+            <data key="shared name">39 (-) 83</data>
+            <data key="shared interaction">-</data>
+            <data key="name">39 (-) 83</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="22028" target="22098">
+            <data key="SUID">22802</data>
+            <data key="shared name">39 (-) 74</data>
+            <data key="shared interaction">-</data>
+            <data key="name">39 (-) 74</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="22026" target="22108">
+            <data key="SUID">22800</data>
+            <data key="shared name">38 (-) 79</data>
+            <data key="shared interaction">-</data>
+            <data key="name">38 (-) 79</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="22026" target="22058">
+            <data key="SUID">22798</data>
+            <data key="shared name">38 (-) 54</data>
+            <data key="shared interaction">-</data>
+            <data key="name">38 (-) 54</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="22024" target="22088">
+            <data key="SUID">22796</data>
+            <data key="shared name">37 (-) 69</data>
+            <data key="shared interaction">-</data>
+            <data key="name">37 (-) 69</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="22024" target="22030">
+            <data key="SUID">22794</data>
+            <data key="shared name">37 (-) 40</data>
+            <data key="shared interaction">-</data>
+            <data key="name">37 (-) 40</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="22022" target="22126">
+            <data key="SUID">22792</data>
+            <data key="shared name">36 (-) 88</data>
+            <data key="shared interaction">-</data>
+            <data key="name">36 (-) 88</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="22020" target="22100">
+            <data key="SUID">22790</data>
+            <data key="shared name">35 (-) 75</data>
+            <data key="shared interaction">-</data>
+            <data key="name">35 (-) 75</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="22020" target="22092">
+            <data key="SUID">22788</data>
+            <data key="shared name">35 (-) 71</data>
+            <data key="shared interaction">-</data>
+            <data key="name">35 (-) 71</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="22020" target="22086">
+            <data key="SUID">22786</data>
+            <data key="shared name">35 (-) 68</data>
+            <data key="shared interaction">-</data>
+            <data key="name">35 (-) 68</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="22020" target="22036">
+            <data key="SUID">22784</data>
+            <data key="shared name">35 (-) 43</data>
+            <data key="shared interaction">-</data>
+            <data key="name">35 (-) 43</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="22018" target="22032">
+            <data key="SUID">22782</data>
+            <data key="shared name">34 (-) 41</data>
+            <data key="shared interaction">-</data>
+            <data key="name">34 (-) 41</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="22016" target="22102">
+            <data key="SUID">22780</data>
+            <data key="shared name">33 (-) 76</data>
+            <data key="shared interaction">-</data>
+            <data key="name">33 (-) 76</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="22016" target="22070">
+            <data key="SUID">22778</data>
+            <data key="shared name">33 (-) 60</data>
+            <data key="shared interaction">-</data>
+            <data key="name">33 (-) 60</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="22016" target="22056">
+            <data key="SUID">22776</data>
+            <data key="shared name">33 (-) 53</data>
+            <data key="shared interaction">-</data>
+            <data key="name">33 (-) 53</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="22016" target="22048">
+            <data key="SUID">22774</data>
+            <data key="shared name">33 (-) 49</data>
+            <data key="shared interaction">-</data>
+            <data key="name">33 (-) 49</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="22016" target="22024">
+            <data key="SUID">22772</data>
+            <data key="shared name">33 (-) 37</data>
+            <data key="shared interaction">-</data>
+            <data key="name">33 (-) 37</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="22014" target="22070">
+            <data key="SUID">22770</data>
+            <data key="shared name">32 (-) 60</data>
+            <data key="shared interaction">-</data>
+            <data key="name">32 (-) 60</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="22014" target="22054">
+            <data key="SUID">22768</data>
+            <data key="shared name">32 (-) 52</data>
+            <data key="shared interaction">-</data>
+            <data key="name">32 (-) 52</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="22014" target="22032">
+            <data key="SUID">22766</data>
+            <data key="shared name">32 (-) 41</data>
+            <data key="shared interaction">-</data>
+            <data key="name">32 (-) 41</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="22014" target="22022">
+            <data key="SUID">22764</data>
+            <data key="shared name">32 (-) 36</data>
+            <data key="shared interaction">-</data>
+            <data key="name">32 (-) 36</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="22012" target="22030">
+            <data key="SUID">22762</data>
+            <data key="shared name">31 (-) 40</data>
+            <data key="shared interaction">-</data>
+            <data key="name">31 (-) 40</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="22012" target="22018">
+            <data key="SUID">22760</data>
+            <data key="shared name">31 (-) 34</data>
+            <data key="shared interaction">-</data>
+            <data key="name">31 (-) 34</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="22012" target="22014">
+            <data key="SUID">22758</data>
+            <data key="shared name">31 (-) 32</data>
+            <data key="shared interaction">-</data>
+            <data key="name">31 (-) 32</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="22010" target="22110">
+            <data key="SUID">22756</data>
+            <data key="shared name">30 (-) 80</data>
+            <data key="shared interaction">-</data>
+            <data key="name">30 (-) 80</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="22010" target="22102">
+            <data key="SUID">22754</data>
+            <data key="shared name">30 (-) 76</data>
+            <data key="shared interaction">-</data>
+            <data key="name">30 (-) 76</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="22010" target="22100">
+            <data key="SUID">22752</data>
+            <data key="shared name">30 (-) 75</data>
+            <data key="shared interaction">-</data>
+            <data key="name">30 (-) 75</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="22010" target="22084">
+            <data key="SUID">22750</data>
+            <data key="shared name">30 (-) 67</data>
+            <data key="shared interaction">-</data>
+            <data key="name">30 (-) 67</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="22010" target="22018">
+            <data key="SUID">22748</data>
+            <data key="shared name">30 (-) 34</data>
+            <data key="shared interaction">-</data>
+            <data key="name">30 (-) 34</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="22006" target="22144">
+            <data key="SUID">22746</data>
+            <data key="shared name">28 (-) 97</data>
+            <data key="shared interaction">-</data>
+            <data key="name">28 (-) 97</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="22006" target="22060">
+            <data key="SUID">22744</data>
+            <data key="shared name">28 (-) 55</data>
+            <data key="shared interaction">-</data>
+            <data key="name">28 (-) 55</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="22006" target="22050">
+            <data key="SUID">22742</data>
+            <data key="shared name">28 (-) 50</data>
+            <data key="shared interaction">-</data>
+            <data key="name">28 (-) 50</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="22006" target="22042">
+            <data key="SUID">22740</data>
+            <data key="shared name">28 (-) 46</data>
+            <data key="shared interaction">-</data>
+            <data key="name">28 (-) 46</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="22004" target="22078">
+            <data key="SUID">22738</data>
+            <data key="shared name">27 (-) 64</data>
+            <data key="shared interaction">-</data>
+            <data key="name">27 (-) 64</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="22004" target="22054">
+            <data key="SUID">22736</data>
+            <data key="shared name">27 (-) 52</data>
+            <data key="shared interaction">-</data>
+            <data key="name">27 (-) 52</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="22004" target="22006">
+            <data key="SUID">22734</data>
+            <data key="shared name">27 (-) 28</data>
+            <data key="shared interaction">-</data>
+            <data key="name">27 (-) 28</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="22002" target="22142">
+            <data key="SUID">22732</data>
+            <data key="shared name">26 (-) 96</data>
+            <data key="shared interaction">-</data>
+            <data key="name">26 (-) 96</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="22002" target="22132">
+            <data key="SUID">22730</data>
+            <data key="shared name">26 (-) 91</data>
+            <data key="shared interaction">-</data>
+            <data key="name">26 (-) 91</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="22002" target="22122">
+            <data key="SUID">22728</data>
+            <data key="shared name">26 (-) 86</data>
+            <data key="shared interaction">-</data>
+            <data key="name">26 (-) 86</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="22002" target="22100">
+            <data key="SUID">22726</data>
+            <data key="shared name">26 (-) 75</data>
+            <data key="shared interaction">-</data>
+            <data key="name">26 (-) 75</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="22002" target="22092">
+            <data key="SUID">22724</data>
+            <data key="shared name">26 (-) 71</data>
+            <data key="shared interaction">-</data>
+            <data key="name">26 (-) 71</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="22002" target="22076">
+            <data key="SUID">22722</data>
+            <data key="shared name">26 (-) 63</data>
+            <data key="shared interaction">-</data>
+            <data key="name">26 (-) 63</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="22002" target="22024">
+            <data key="SUID">22720</data>
+            <data key="shared name">26 (-) 37</data>
+            <data key="shared interaction">-</data>
+            <data key="name">26 (-) 37</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="22002" target="22020">
+            <data key="SUID">22718</data>
+            <data key="shared name">26 (-) 35</data>
+            <data key="shared interaction">-</data>
+            <data key="name">26 (-) 35</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="22000" target="22034">
+            <data key="SUID">22716</data>
+            <data key="shared name">25 (-) 42</data>
+            <data key="shared interaction">-</data>
+            <data key="name">25 (-) 42</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21998" target="22144">
+            <data key="SUID">22714</data>
+            <data key="shared name">24 (-) 97</data>
+            <data key="shared interaction">-</data>
+            <data key="name">24 (-) 97</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21998" target="22136">
+            <data key="SUID">22712</data>
+            <data key="shared name">24 (-) 93</data>
+            <data key="shared interaction">-</data>
+            <data key="name">24 (-) 93</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21998" target="22120">
+            <data key="SUID">22710</data>
+            <data key="shared name">24 (-) 85</data>
+            <data key="shared interaction">-</data>
+            <data key="name">24 (-) 85</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21998" target="22118">
+            <data key="SUID">22708</data>
+            <data key="shared name">24 (-) 84</data>
+            <data key="shared interaction">-</data>
+            <data key="name">24 (-) 84</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21998" target="22112">
+            <data key="SUID">22706</data>
+            <data key="shared name">24 (-) 81</data>
+            <data key="shared interaction">-</data>
+            <data key="name">24 (-) 81</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21998" target="22106">
+            <data key="SUID">22704</data>
+            <data key="shared name">24 (-) 78</data>
+            <data key="shared interaction">-</data>
+            <data key="name">24 (-) 78</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21998" target="22090">
+            <data key="SUID">22702</data>
+            <data key="shared name">24 (-) 70</data>
+            <data key="shared interaction">-</data>
+            <data key="name">24 (-) 70</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21998" target="22010">
+            <data key="SUID">22700</data>
+            <data key="shared name">24 (-) 30</data>
+            <data key="shared interaction">-</data>
+            <data key="name">24 (-) 30</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21998" target="22000">
+            <data key="SUID">22698</data>
+            <data key="shared name">24 (-) 25</data>
+            <data key="shared interaction">-</data>
+            <data key="name">24 (-) 25</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21996" target="22022">
+            <data key="SUID">22696</data>
+            <data key="shared name">23 (-) 36</data>
+            <data key="shared interaction">-</data>
+            <data key="name">23 (-) 36</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21994" target="22136">
+            <data key="SUID">22694</data>
+            <data key="shared name">22 (-) 93</data>
+            <data key="shared interaction">-</data>
+            <data key="name">22 (-) 93</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21994" target="22102">
+            <data key="SUID">22692</data>
+            <data key="shared name">22 (-) 76</data>
+            <data key="shared interaction">-</data>
+            <data key="name">22 (-) 76</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21994" target="22044">
+            <data key="SUID">22690</data>
+            <data key="shared name">22 (-) 47</data>
+            <data key="shared interaction">-</data>
+            <data key="name">22 (-) 47</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21994" target="22026">
+            <data key="SUID">22688</data>
+            <data key="shared name">22 (-) 38</data>
+            <data key="shared interaction">-</data>
+            <data key="name">22 (-) 38</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21994" target="22000">
+            <data key="SUID">22686</data>
+            <data key="shared name">22 (-) 25</data>
+            <data key="shared interaction">-</data>
+            <data key="name">22 (-) 25</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21994" target="21996">
+            <data key="SUID">22684</data>
+            <data key="shared name">22 (-) 23</data>
+            <data key="shared interaction">-</data>
+            <data key="name">22 (-) 23</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21992" target="22128">
+            <data key="SUID">22682</data>
+            <data key="shared name">21 (-) 89</data>
+            <data key="shared interaction">-</data>
+            <data key="name">21 (-) 89</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21992" target="22078">
+            <data key="SUID">22680</data>
+            <data key="shared name">21 (-) 64</data>
+            <data key="shared interaction">-</data>
+            <data key="name">21 (-) 64</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21992" target="22070">
+            <data key="SUID">22678</data>
+            <data key="shared name">21 (-) 60</data>
+            <data key="shared interaction">-</data>
+            <data key="name">21 (-) 60</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21992" target="22052">
+            <data key="SUID">22676</data>
+            <data key="shared name">21 (-) 51</data>
+            <data key="shared interaction">-</data>
+            <data key="name">21 (-) 51</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21992" target="22046">
+            <data key="SUID">22674</data>
+            <data key="shared name">21 (-) 48</data>
+            <data key="shared interaction">-</data>
+            <data key="name">21 (-) 48</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21992" target="22044">
+            <data key="SUID">22672</data>
+            <data key="shared name">21 (-) 47</data>
+            <data key="shared interaction">-</data>
+            <data key="name">21 (-) 47</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21992" target="22040">
+            <data key="SUID">22670</data>
+            <data key="shared name">21 (-) 45</data>
+            <data key="shared interaction">-</data>
+            <data key="name">21 (-) 45</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21992" target="22016">
+            <data key="SUID">22668</data>
+            <data key="shared name">21 (-) 33</data>
+            <data key="shared interaction">-</data>
+            <data key="name">21 (-) 33</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21992" target="22014">
+            <data key="SUID">22666</data>
+            <data key="shared name">21 (-) 32</data>
+            <data key="shared interaction">-</data>
+            <data key="name">21 (-) 32</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21992" target="22012">
+            <data key="SUID">22664</data>
+            <data key="shared name">21 (-) 31</data>
+            <data key="shared interaction">-</data>
+            <data key="name">21 (-) 31</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21992" target="22002">
+            <data key="SUID">22662</data>
+            <data key="shared name">21 (-) 26</data>
+            <data key="shared interaction">-</data>
+            <data key="name">21 (-) 26</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21990" target="22110">
+            <data key="SUID">22660</data>
+            <data key="shared name">20 (-) 80</data>
+            <data key="shared interaction">-</data>
+            <data key="name">20 (-) 80</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21990" target="22064">
+            <data key="SUID">22658</data>
+            <data key="shared name">20 (-) 57</data>
+            <data key="shared interaction">-</data>
+            <data key="name">20 (-) 57</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21990" target="22000">
+            <data key="SUID">22656</data>
+            <data key="shared name">20 (-) 25</data>
+            <data key="shared interaction">-</data>
+            <data key="name">20 (-) 25</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21988" target="22122">
+            <data key="SUID">22654</data>
+            <data key="shared name">19 (-) 86</data>
+            <data key="shared interaction">-</data>
+            <data key="name">19 (-) 86</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21988" target="22104">
+            <data key="SUID">22652</data>
+            <data key="shared name">19 (-) 77</data>
+            <data key="shared interaction">-</data>
+            <data key="name">19 (-) 77</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21988" target="22096">
+            <data key="SUID">22650</data>
+            <data key="shared name">19 (-) 73</data>
+            <data key="shared interaction">-</data>
+            <data key="name">19 (-) 73</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21988" target="22058">
+            <data key="SUID">22648</data>
+            <data key="shared name">19 (-) 54</data>
+            <data key="shared interaction">-</data>
+            <data key="name">19 (-) 54</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21986" target="22140">
+            <data key="SUID">22646</data>
+            <data key="shared name">18 (-) 95</data>
+            <data key="shared interaction">-</data>
+            <data key="name">18 (-) 95</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21986" target="22130">
+            <data key="SUID">22644</data>
+            <data key="shared name">18 (-) 90</data>
+            <data key="shared interaction">-</data>
+            <data key="name">18 (-) 90</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21986" target="22116">
+            <data key="SUID">22642</data>
+            <data key="shared name">18 (-) 83</data>
+            <data key="shared interaction">-</data>
+            <data key="name">18 (-) 83</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21986" target="22060">
+            <data key="SUID">22640</data>
+            <data key="shared name">18 (-) 55</data>
+            <data key="shared interaction">-</data>
+            <data key="name">18 (-) 55</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21986" target="22038">
+            <data key="SUID">22638</data>
+            <data key="shared name">18 (-) 44</data>
+            <data key="shared interaction">-</data>
+            <data key="name">18 (-) 44</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21986" target="22036">
+            <data key="SUID">22636</data>
+            <data key="shared name">18 (-) 43</data>
+            <data key="shared interaction">-</data>
+            <data key="name">18 (-) 43</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21986" target="22026">
+            <data key="SUID">22634</data>
+            <data key="shared name">18 (-) 38</data>
+            <data key="shared interaction">-</data>
+            <data key="name">18 (-) 38</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21986" target="22012">
+            <data key="SUID">22632</data>
+            <data key="shared name">18 (-) 31</data>
+            <data key="shared interaction">-</data>
+            <data key="name">18 (-) 31</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21986" target="21996">
+            <data key="SUID">22630</data>
+            <data key="shared name">18 (-) 23</data>
+            <data key="shared interaction">-</data>
+            <data key="name">18 (-) 23</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21984" target="22142">
+            <data key="SUID">22628</data>
+            <data key="shared name">17 (-) 96</data>
+            <data key="shared interaction">-</data>
+            <data key="name">17 (-) 96</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21984" target="22140">
+            <data key="SUID">22626</data>
+            <data key="shared name">17 (-) 95</data>
+            <data key="shared interaction">-</data>
+            <data key="name">17 (-) 95</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21984" target="22132">
+            <data key="SUID">22624</data>
+            <data key="shared name">17 (-) 91</data>
+            <data key="shared interaction">-</data>
+            <data key="name">17 (-) 91</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21984" target="22114">
+            <data key="SUID">22622</data>
+            <data key="shared name">17 (-) 82</data>
+            <data key="shared interaction">-</data>
+            <data key="name">17 (-) 82</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21984" target="22072">
+            <data key="SUID">22620</data>
+            <data key="shared name">17 (-) 61</data>
+            <data key="shared interaction">-</data>
+            <data key="name">17 (-) 61</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21984" target="22068">
+            <data key="SUID">22618</data>
+            <data key="shared name">17 (-) 59</data>
+            <data key="shared interaction">-</data>
+            <data key="name">17 (-) 59</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21984" target="22014">
+            <data key="SUID">22616</data>
+            <data key="shared name">17 (-) 32</data>
+            <data key="shared interaction">-</data>
+            <data key="name">17 (-) 32</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21984" target="21988">
+            <data key="SUID">22614</data>
+            <data key="shared name">17 (-) 19</data>
+            <data key="shared interaction">-</data>
+            <data key="name">17 (-) 19</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21982" target="22070">
+            <data key="SUID">22612</data>
+            <data key="shared name">16 (-) 60</data>
+            <data key="shared interaction">-</data>
+            <data key="name">16 (-) 60</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21982" target="22048">
+            <data key="SUID">22610</data>
+            <data key="shared name">16 (-) 49</data>
+            <data key="shared interaction">-</data>
+            <data key="name">16 (-) 49</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21982" target="21992">
+            <data key="SUID">22608</data>
+            <data key="shared name">16 (-) 21</data>
+            <data key="shared interaction">-</data>
+            <data key="name">16 (-) 21</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21980" target="22072">
+            <data key="SUID">22606</data>
+            <data key="shared name">15 (-) 61</data>
+            <data key="shared interaction">-</data>
+            <data key="name">15 (-) 61</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21980" target="22062">
+            <data key="SUID">22604</data>
+            <data key="shared name">15 (-) 56</data>
+            <data key="shared interaction">-</data>
+            <data key="name">15 (-) 56</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21980" target="22048">
+            <data key="SUID">22602</data>
+            <data key="shared name">15 (-) 49</data>
+            <data key="shared interaction">-</data>
+            <data key="name">15 (-) 49</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21980" target="22008">
+            <data key="SUID">22600</data>
+            <data key="shared name">15 (-) 29</data>
+            <data key="shared interaction">-</data>
+            <data key="name">15 (-) 29</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21978" target="22128">
+            <data key="SUID">22598</data>
+            <data key="shared name">14 (-) 89</data>
+            <data key="shared interaction">-</data>
+            <data key="name">14 (-) 89</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21978" target="22114">
+            <data key="SUID">22596</data>
+            <data key="shared name">14 (-) 82</data>
+            <data key="shared interaction">-</data>
+            <data key="name">14 (-) 82</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21978" target="21984">
+            <data key="SUID">22594</data>
+            <data key="shared name">14 (-) 17</data>
+            <data key="shared interaction">-</data>
+            <data key="name">14 (-) 17</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21976" target="22118">
+            <data key="SUID">22592</data>
+            <data key="shared name">13 (-) 84</data>
+            <data key="shared interaction">-</data>
+            <data key="name">13 (-) 84</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21976" target="22096">
+            <data key="SUID">22590</data>
+            <data key="shared name">13 (-) 73</data>
+            <data key="shared interaction">-</data>
+            <data key="name">13 (-) 73</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21976" target="22094">
+            <data key="SUID">22588</data>
+            <data key="shared name">13 (-) 72</data>
+            <data key="shared interaction">-</data>
+            <data key="name">13 (-) 72</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21976" target="22090">
+            <data key="SUID">22586</data>
+            <data key="shared name">13 (-) 70</data>
+            <data key="shared interaction">-</data>
+            <data key="name">13 (-) 70</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21976" target="22086">
+            <data key="SUID">22584</data>
+            <data key="shared name">13 (-) 68</data>
+            <data key="shared interaction">-</data>
+            <data key="name">13 (-) 68</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21976" target="22084">
+            <data key="SUID">22582</data>
+            <data key="shared name">13 (-) 67</data>
+            <data key="shared interaction">-</data>
+            <data key="name">13 (-) 67</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21976" target="22074">
+            <data key="SUID">22580</data>
+            <data key="shared name">13 (-) 62</data>
+            <data key="shared interaction">-</data>
+            <data key="name">13 (-) 62</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21976" target="22072">
+            <data key="SUID">22578</data>
+            <data key="shared name">13 (-) 61</data>
+            <data key="shared interaction">-</data>
+            <data key="name">13 (-) 61</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21976" target="22032">
+            <data key="SUID">22576</data>
+            <data key="shared name">13 (-) 41</data>
+            <data key="shared interaction">-</data>
+            <data key="name">13 (-) 41</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21976" target="22004">
+            <data key="SUID">22574</data>
+            <data key="shared name">13 (-) 27</data>
+            <data key="shared interaction">-</data>
+            <data key="name">13 (-) 27</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21976" target="21990">
+            <data key="SUID">22572</data>
+            <data key="shared name">13 (-) 20</data>
+            <data key="shared interaction">-</data>
+            <data key="name">13 (-) 20</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21976" target="21986">
+            <data key="SUID">22570</data>
+            <data key="shared name">13 (-) 18</data>
+            <data key="shared interaction">-</data>
+            <data key="name">13 (-) 18</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21976" target="21982">
+            <data key="SUID">22568</data>
+            <data key="shared name">13 (-) 16</data>
+            <data key="shared interaction">-</data>
+            <data key="name">13 (-) 16</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21974" target="22132">
+            <data key="SUID">22566</data>
+            <data key="shared name">12 (-) 91</data>
+            <data key="shared interaction">-</data>
+            <data key="name">12 (-) 91</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21974" target="22124">
+            <data key="SUID">22564</data>
+            <data key="shared name">12 (-) 87</data>
+            <data key="shared interaction">-</data>
+            <data key="name">12 (-) 87</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21974" target="22110">
+            <data key="SUID">22562</data>
+            <data key="shared name">12 (-) 80</data>
+            <data key="shared interaction">-</data>
+            <data key="name">12 (-) 80</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21974" target="22108">
+            <data key="SUID">22560</data>
+            <data key="shared name">12 (-) 79</data>
+            <data key="shared interaction">-</data>
+            <data key="name">12 (-) 79</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21974" target="22102">
+            <data key="SUID">22558</data>
+            <data key="shared name">12 (-) 76</data>
+            <data key="shared interaction">-</data>
+            <data key="name">12 (-) 76</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21974" target="22090">
+            <data key="SUID">22556</data>
+            <data key="shared name">12 (-) 70</data>
+            <data key="shared interaction">-</data>
+            <data key="name">12 (-) 70</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21974" target="22058">
+            <data key="SUID">22554</data>
+            <data key="shared name">12 (-) 54</data>
+            <data key="shared interaction">-</data>
+            <data key="name">12 (-) 54</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21974" target="22054">
+            <data key="SUID">22552</data>
+            <data key="shared name">12 (-) 52</data>
+            <data key="shared interaction">-</data>
+            <data key="name">12 (-) 52</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21974" target="22050">
+            <data key="SUID">22550</data>
+            <data key="shared name">12 (-) 50</data>
+            <data key="shared interaction">-</data>
+            <data key="name">12 (-) 50</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21974" target="22048">
+            <data key="SUID">22548</data>
+            <data key="shared name">12 (-) 49</data>
+            <data key="shared interaction">-</data>
+            <data key="name">12 (-) 49</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21974" target="22044">
+            <data key="SUID">22546</data>
+            <data key="shared name">12 (-) 47</data>
+            <data key="shared interaction">-</data>
+            <data key="name">12 (-) 47</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21974" target="21998">
+            <data key="SUID">22544</data>
+            <data key="shared name">12 (-) 24</data>
+            <data key="shared interaction">-</data>
+            <data key="name">12 (-) 24</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21974" target="21994">
+            <data key="SUID">22542</data>
+            <data key="shared name">12 (-) 22</data>
+            <data key="shared interaction">-</data>
+            <data key="name">12 (-) 22</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21974" target="21986">
+            <data key="SUID">22540</data>
+            <data key="shared name">12 (-) 18</data>
+            <data key="shared interaction">-</data>
+            <data key="name">12 (-) 18</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21974" target="21982">
+            <data key="SUID">22538</data>
+            <data key="shared name">12 (-) 16</data>
+            <data key="shared interaction">-</data>
+            <data key="name">12 (-) 16</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21972" target="22146">
+            <data key="SUID">22536</data>
+            <data key="shared name">11 (-) 98</data>
+            <data key="shared interaction">-</data>
+            <data key="name">11 (-) 98</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21972" target="22130">
+            <data key="SUID">22534</data>
+            <data key="shared name">11 (-) 90</data>
+            <data key="shared interaction">-</data>
+            <data key="name">11 (-) 90</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21972" target="22092">
+            <data key="SUID">22532</data>
+            <data key="shared name">11 (-) 71</data>
+            <data key="shared interaction">-</data>
+            <data key="name">11 (-) 71</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21972" target="22082">
+            <data key="SUID">22530</data>
+            <data key="shared name">11 (-) 66</data>
+            <data key="shared interaction">-</data>
+            <data key="name">11 (-) 66</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21972" target="22068">
+            <data key="SUID">22528</data>
+            <data key="shared name">11 (-) 59</data>
+            <data key="shared interaction">-</data>
+            <data key="name">11 (-) 59</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21972" target="22062">
+            <data key="SUID">22526</data>
+            <data key="shared name">11 (-) 56</data>
+            <data key="shared interaction">-</data>
+            <data key="name">11 (-) 56</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21972" target="22040">
+            <data key="SUID">22524</data>
+            <data key="shared name">11 (-) 45</data>
+            <data key="shared interaction">-</data>
+            <data key="name">11 (-) 45</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21972" target="22030">
+            <data key="SUID">22522</data>
+            <data key="shared name">11 (-) 40</data>
+            <data key="shared interaction">-</data>
+            <data key="name">11 (-) 40</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21972" target="22018">
+            <data key="SUID">22520</data>
+            <data key="shared name">11 (-) 34</data>
+            <data key="shared interaction">-</data>
+            <data key="name">11 (-) 34</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21972" target="22016">
+            <data key="SUID">22518</data>
+            <data key="shared name">11 (-) 33</data>
+            <data key="shared interaction">-</data>
+            <data key="name">11 (-) 33</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21972" target="22008">
+            <data key="SUID">22516</data>
+            <data key="shared name">11 (-) 29</data>
+            <data key="shared interaction">-</data>
+            <data key="name">11 (-) 29</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21972" target="21992">
+            <data key="SUID">22514</data>
+            <data key="shared name">11 (-) 21</data>
+            <data key="shared interaction">-</data>
+            <data key="name">11 (-) 21</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21972" target="21990">
+            <data key="SUID">22512</data>
+            <data key="shared name">11 (-) 20</data>
+            <data key="shared interaction">-</data>
+            <data key="name">11 (-) 20</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21972" target="21986">
+            <data key="SUID">22510</data>
+            <data key="shared name">11 (-) 18</data>
+            <data key="shared interaction">-</data>
+            <data key="name">11 (-) 18</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21972" target="21980">
+            <data key="SUID">22508</data>
+            <data key="shared name">11 (-) 15</data>
+            <data key="shared interaction">-</data>
+            <data key="name">11 (-) 15</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21972" target="21976">
+            <data key="SUID">22506</data>
+            <data key="shared name">11 (-) 13</data>
+            <data key="shared interaction">-</data>
+            <data key="name">11 (-) 13</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21970" target="22148">
+            <data key="SUID">22504</data>
+            <data key="shared name">10 (-) 99</data>
+            <data key="shared interaction">-</data>
+            <data key="name">10 (-) 99</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21970" target="22094">
+            <data key="SUID">22502</data>
+            <data key="shared name">10 (-) 72</data>
+            <data key="shared interaction">-</data>
+            <data key="name">10 (-) 72</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21970" target="22068">
+            <data key="SUID">22500</data>
+            <data key="shared name">10 (-) 59</data>
+            <data key="shared interaction">-</data>
+            <data key="name">10 (-) 59</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21970" target="22058">
+            <data key="SUID">22498</data>
+            <data key="shared name">10 (-) 54</data>
+            <data key="shared interaction">-</data>
+            <data key="name">10 (-) 54</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21970" target="22050">
+            <data key="SUID">22496</data>
+            <data key="shared name">10 (-) 50</data>
+            <data key="shared interaction">-</data>
+            <data key="name">10 (-) 50</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21970" target="22044">
+            <data key="SUID">22494</data>
+            <data key="shared name">10 (-) 47</data>
+            <data key="shared interaction">-</data>
+            <data key="name">10 (-) 47</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21970" target="22020">
+            <data key="SUID">22492</data>
+            <data key="shared name">10 (-) 35</data>
+            <data key="shared interaction">-</data>
+            <data key="name">10 (-) 35</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21970" target="22012">
+            <data key="SUID">22490</data>
+            <data key="shared name">10 (-) 31</data>
+            <data key="shared interaction">-</data>
+            <data key="name">10 (-) 31</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21970" target="21978">
+            <data key="SUID">22488</data>
+            <data key="shared name">10 (-) 14</data>
+            <data key="shared interaction">-</data>
+            <data key="name">10 (-) 14</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21970" target="21974">
+            <data key="SUID">22486</data>
+            <data key="shared name">10 (-) 12</data>
+            <data key="shared interaction">-</data>
+            <data key="name">10 (-) 12</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21970" target="21972">
+            <data key="SUID">22484</data>
+            <data key="shared name">10 (-) 11</data>
+            <data key="shared interaction">-</data>
+            <data key="name">10 (-) 11</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21968" target="22138">
+            <data key="SUID">22482</data>
+            <data key="shared name">9 (-) 94</data>
+            <data key="shared interaction">-</data>
+            <data key="name">9 (-) 94</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21968" target="22130">
+            <data key="SUID">22480</data>
+            <data key="shared name">9 (-) 90</data>
+            <data key="shared interaction">-</data>
+            <data key="name">9 (-) 90</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21968" target="22078">
+            <data key="SUID">22478</data>
+            <data key="shared name">9 (-) 64</data>
+            <data key="shared interaction">-</data>
+            <data key="name">9 (-) 64</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21968" target="22054">
+            <data key="SUID">22476</data>
+            <data key="shared name">9 (-) 52</data>
+            <data key="shared interaction">-</data>
+            <data key="name">9 (-) 52</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21968" target="22036">
+            <data key="SUID">22474</data>
+            <data key="shared name">9 (-) 43</data>
+            <data key="shared interaction">-</data>
+            <data key="name">9 (-) 43</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21968" target="22034">
+            <data key="SUID">22472</data>
+            <data key="shared name">9 (-) 42</data>
+            <data key="shared interaction">-</data>
+            <data key="name">9 (-) 42</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21968" target="22010">
+            <data key="SUID">22470</data>
+            <data key="shared name">9 (-) 30</data>
+            <data key="shared interaction">-</data>
+            <data key="name">9 (-) 30</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21968" target="22004">
+            <data key="SUID">22468</data>
+            <data key="shared name">9 (-) 27</data>
+            <data key="shared interaction">-</data>
+            <data key="name">9 (-) 27</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21968" target="21992">
+            <data key="SUID">22466</data>
+            <data key="shared name">9 (-) 21</data>
+            <data key="shared interaction">-</data>
+            <data key="name">9 (-) 21</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21968" target="21978">
+            <data key="SUID">22464</data>
+            <data key="shared name">9 (-) 14</data>
+            <data key="shared interaction">-</data>
+            <data key="name">9 (-) 14</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21966" target="22134">
+            <data key="SUID">22462</data>
+            <data key="shared name">8 (-) 92</data>
+            <data key="shared interaction">-</data>
+            <data key="name">8 (-) 92</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21966" target="22124">
+            <data key="SUID">22460</data>
+            <data key="shared name">8 (-) 87</data>
+            <data key="shared interaction">-</data>
+            <data key="name">8 (-) 87</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21966" target="22094">
+            <data key="SUID">22458</data>
+            <data key="shared name">8 (-) 72</data>
+            <data key="shared interaction">-</data>
+            <data key="name">8 (-) 72</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21966" target="22082">
+            <data key="SUID">22456</data>
+            <data key="shared name">8 (-) 66</data>
+            <data key="shared interaction">-</data>
+            <data key="name">8 (-) 66</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21966" target="22066">
+            <data key="SUID">22454</data>
+            <data key="shared name">8 (-) 58</data>
+            <data key="shared interaction">-</data>
+            <data key="name">8 (-) 58</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21966" target="22064">
+            <data key="SUID">22452</data>
+            <data key="shared name">8 (-) 57</data>
+            <data key="shared interaction">-</data>
+            <data key="name">8 (-) 57</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21966" target="22038">
+            <data key="SUID">22450</data>
+            <data key="shared name">8 (-) 44</data>
+            <data key="shared interaction">-</data>
+            <data key="name">8 (-) 44</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21966" target="22028">
+            <data key="SUID">22448</data>
+            <data key="shared name">8 (-) 39</data>
+            <data key="shared interaction">-</data>
+            <data key="name">8 (-) 39</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21966" target="22020">
+            <data key="SUID">22446</data>
+            <data key="shared name">8 (-) 35</data>
+            <data key="shared interaction">-</data>
+            <data key="name">8 (-) 35</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21966" target="21994">
+            <data key="SUID">22444</data>
+            <data key="shared name">8 (-) 22</data>
+            <data key="shared interaction">-</data>
+            <data key="name">8 (-) 22</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21966" target="21976">
+            <data key="SUID">22442</data>
+            <data key="shared name">8 (-) 13</data>
+            <data key="shared interaction">-</data>
+            <data key="name">8 (-) 13</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21966" target="21972">
+            <data key="SUID">22440</data>
+            <data key="shared name">8 (-) 11</data>
+            <data key="shared interaction">-</data>
+            <data key="name">8 (-) 11</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21966" target="21968">
+            <data key="SUID">22438</data>
+            <data key="shared name">8 (-) 9</data>
+            <data key="shared interaction">-</data>
+            <data key="name">8 (-) 9</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21964" target="22126">
+            <data key="SUID">22436</data>
+            <data key="shared name">7 (-) 88</data>
+            <data key="shared interaction">-</data>
+            <data key="name">7 (-) 88</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21964" target="22104">
+            <data key="SUID">22434</data>
+            <data key="shared name">7 (-) 77</data>
+            <data key="shared interaction">-</data>
+            <data key="name">7 (-) 77</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21964" target="22094">
+            <data key="SUID">22432</data>
+            <data key="shared name">7 (-) 72</data>
+            <data key="shared interaction">-</data>
+            <data key="name">7 (-) 72</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21964" target="22084">
+            <data key="SUID">22430</data>
+            <data key="shared name">7 (-) 67</data>
+            <data key="shared interaction">-</data>
+            <data key="name">7 (-) 67</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21964" target="22066">
+            <data key="SUID">22428</data>
+            <data key="shared name">7 (-) 58</data>
+            <data key="shared interaction">-</data>
+            <data key="name">7 (-) 58</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21964" target="22038">
+            <data key="SUID">22426</data>
+            <data key="shared name">7 (-) 44</data>
+            <data key="shared interaction">-</data>
+            <data key="name">7 (-) 44</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21964" target="22022">
+            <data key="SUID">22424</data>
+            <data key="shared name">7 (-) 36</data>
+            <data key="shared interaction">-</data>
+            <data key="name">7 (-) 36</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21964" target="22016">
+            <data key="SUID">22422</data>
+            <data key="shared name">7 (-) 33</data>
+            <data key="shared interaction">-</data>
+            <data key="name">7 (-) 33</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21964" target="22008">
+            <data key="SUID">22420</data>
+            <data key="shared name">7 (-) 29</data>
+            <data key="shared interaction">-</data>
+            <data key="name">7 (-) 29</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21964" target="22004">
+            <data key="SUID">22418</data>
+            <data key="shared name">7 (-) 27</data>
+            <data key="shared interaction">-</data>
+            <data key="name">7 (-) 27</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21964" target="22002">
+            <data key="SUID">22416</data>
+            <data key="shared name">7 (-) 26</data>
+            <data key="shared interaction">-</data>
+            <data key="name">7 (-) 26</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21964" target="21998">
+            <data key="SUID">22414</data>
+            <data key="shared name">7 (-) 24</data>
+            <data key="shared interaction">-</data>
+            <data key="name">7 (-) 24</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21964" target="21980">
+            <data key="SUID">22412</data>
+            <data key="shared name">7 (-) 15</data>
+            <data key="shared interaction">-</data>
+            <data key="name">7 (-) 15</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21964" target="21978">
+            <data key="SUID">22410</data>
+            <data key="shared name">7 (-) 14</data>
+            <data key="shared interaction">-</data>
+            <data key="name">7 (-) 14</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21964" target="21976">
+            <data key="SUID">22408</data>
+            <data key="shared name">7 (-) 13</data>
+            <data key="shared interaction">-</data>
+            <data key="name">7 (-) 13</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21964" target="21970">
+            <data key="SUID">22406</data>
+            <data key="shared name">7 (-) 10</data>
+            <data key="shared interaction">-</data>
+            <data key="name">7 (-) 10</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21962" target="22148">
+            <data key="SUID">22404</data>
+            <data key="shared name">6 (-) 99</data>
+            <data key="shared interaction">-</data>
+            <data key="name">6 (-) 99</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21962" target="22140">
+            <data key="SUID">22402</data>
+            <data key="shared name">6 (-) 95</data>
+            <data key="shared interaction">-</data>
+            <data key="name">6 (-) 95</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21962" target="22136">
+            <data key="SUID">22400</data>
+            <data key="shared name">6 (-) 93</data>
+            <data key="shared interaction">-</data>
+            <data key="name">6 (-) 93</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21962" target="22134">
+            <data key="SUID">22398</data>
+            <data key="shared name">6 (-) 92</data>
+            <data key="shared interaction">-</data>
+            <data key="name">6 (-) 92</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21962" target="22132">
+            <data key="SUID">22396</data>
+            <data key="shared name">6 (-) 91</data>
+            <data key="shared interaction">-</data>
+            <data key="name">6 (-) 91</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21962" target="22122">
+            <data key="SUID">22394</data>
+            <data key="shared name">6 (-) 86</data>
+            <data key="shared interaction">-</data>
+            <data key="name">6 (-) 86</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21962" target="22120">
+            <data key="SUID">22392</data>
+            <data key="shared name">6 (-) 85</data>
+            <data key="shared interaction">-</data>
+            <data key="name">6 (-) 85</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21962" target="22118">
+            <data key="SUID">22390</data>
+            <data key="shared name">6 (-) 84</data>
+            <data key="shared interaction">-</data>
+            <data key="name">6 (-) 84</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21962" target="22108">
+            <data key="SUID">22388</data>
+            <data key="shared name">6 (-) 79</data>
+            <data key="shared interaction">-</data>
+            <data key="name">6 (-) 79</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21962" target="22106">
+            <data key="SUID">22386</data>
+            <data key="shared name">6 (-) 78</data>
+            <data key="shared interaction">-</data>
+            <data key="name">6 (-) 78</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21962" target="22090">
+            <data key="SUID">22384</data>
+            <data key="shared name">6 (-) 70</data>
+            <data key="shared interaction">-</data>
+            <data key="name">6 (-) 70</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21962" target="22082">
+            <data key="SUID">22382</data>
+            <data key="shared name">6 (-) 66</data>
+            <data key="shared interaction">-</data>
+            <data key="name">6 (-) 66</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21962" target="22050">
+            <data key="SUID">22380</data>
+            <data key="shared name">6 (-) 50</data>
+            <data key="shared interaction">-</data>
+            <data key="name">6 (-) 50</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21962" target="22046">
+            <data key="SUID">22378</data>
+            <data key="shared name">6 (-) 48</data>
+            <data key="shared interaction">-</data>
+            <data key="name">6 (-) 48</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21962" target="22040">
+            <data key="SUID">22376</data>
+            <data key="shared name">6 (-) 45</data>
+            <data key="shared interaction">-</data>
+            <data key="name">6 (-) 45</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21962" target="22034">
+            <data key="SUID">22374</data>
+            <data key="shared name">6 (-) 42</data>
+            <data key="shared interaction">-</data>
+            <data key="name">6 (-) 42</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21962" target="22022">
+            <data key="SUID">22372</data>
+            <data key="shared name">6 (-) 36</data>
+            <data key="shared interaction">-</data>
+            <data key="name">6 (-) 36</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21962" target="22016">
+            <data key="SUID">22370</data>
+            <data key="shared name">6 (-) 33</data>
+            <data key="shared interaction">-</data>
+            <data key="name">6 (-) 33</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21962" target="22010">
+            <data key="SUID">22368</data>
+            <data key="shared name">6 (-) 30</data>
+            <data key="shared interaction">-</data>
+            <data key="name">6 (-) 30</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21962" target="22008">
+            <data key="SUID">22366</data>
+            <data key="shared name">6 (-) 29</data>
+            <data key="shared interaction">-</data>
+            <data key="name">6 (-) 29</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21962" target="22006">
+            <data key="SUID">22364</data>
+            <data key="shared name">6 (-) 28</data>
+            <data key="shared interaction">-</data>
+            <data key="name">6 (-) 28</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21962" target="21990">
+            <data key="SUID">22362</data>
+            <data key="shared name">6 (-) 20</data>
+            <data key="shared interaction">-</data>
+            <data key="name">6 (-) 20</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21962" target="21984">
+            <data key="SUID">22360</data>
+            <data key="shared name">6 (-) 17</data>
+            <data key="shared interaction">-</data>
+            <data key="name">6 (-) 17</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21962" target="21974">
+            <data key="SUID">22358</data>
+            <data key="shared name">6 (-) 12</data>
+            <data key="shared interaction">-</data>
+            <data key="name">6 (-) 12</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21962" target="21970">
+            <data key="SUID">22356</data>
+            <data key="shared name">6 (-) 10</data>
+            <data key="shared interaction">-</data>
+            <data key="name">6 (-) 10</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21962" target="21966">
+            <data key="SUID">22354</data>
+            <data key="shared name">6 (-) 8</data>
+            <data key="shared interaction">-</data>
+            <data key="name">6 (-) 8</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21960" target="22130">
+            <data key="SUID">22352</data>
+            <data key="shared name">5 (-) 90</data>
+            <data key="shared interaction">-</data>
+            <data key="name">5 (-) 90</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21960" target="22104">
+            <data key="SUID">22350</data>
+            <data key="shared name">5 (-) 77</data>
+            <data key="shared interaction">-</data>
+            <data key="name">5 (-) 77</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21960" target="22084">
+            <data key="SUID">22348</data>
+            <data key="shared name">5 (-) 67</data>
+            <data key="shared interaction">-</data>
+            <data key="name">5 (-) 67</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21960" target="22080">
+            <data key="SUID">22346</data>
+            <data key="shared name">5 (-) 65</data>
+            <data key="shared interaction">-</data>
+            <data key="name">5 (-) 65</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21960" target="22076">
+            <data key="SUID">22344</data>
+            <data key="shared name">5 (-) 63</data>
+            <data key="shared interaction">-</data>
+            <data key="name">5 (-) 63</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21960" target="22032">
+            <data key="SUID">22342</data>
+            <data key="shared name">5 (-) 41</data>
+            <data key="shared interaction">-</data>
+            <data key="name">5 (-) 41</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21960" target="22030">
+            <data key="SUID">22340</data>
+            <data key="shared name">5 (-) 40</data>
+            <data key="shared interaction">-</data>
+            <data key="name">5 (-) 40</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21960" target="22028">
+            <data key="SUID">22338</data>
+            <data key="shared name">5 (-) 39</data>
+            <data key="shared interaction">-</data>
+            <data key="name">5 (-) 39</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21960" target="22018">
+            <data key="SUID">22336</data>
+            <data key="shared name">5 (-) 34</data>
+            <data key="shared interaction">-</data>
+            <data key="name">5 (-) 34</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21960" target="22014">
+            <data key="SUID">22334</data>
+            <data key="shared name">5 (-) 32</data>
+            <data key="shared interaction">-</data>
+            <data key="name">5 (-) 32</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21960" target="22006">
+            <data key="SUID">22332</data>
+            <data key="shared name">5 (-) 28</data>
+            <data key="shared interaction">-</data>
+            <data key="name">5 (-) 28</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21960" target="22004">
+            <data key="SUID">22330</data>
+            <data key="shared name">5 (-) 27</data>
+            <data key="shared interaction">-</data>
+            <data key="name">5 (-) 27</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21960" target="22002">
+            <data key="SUID">22328</data>
+            <data key="shared name">5 (-) 26</data>
+            <data key="shared interaction">-</data>
+            <data key="name">5 (-) 26</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21960" target="21998">
+            <data key="SUID">22326</data>
+            <data key="shared name">5 (-) 24</data>
+            <data key="shared interaction">-</data>
+            <data key="name">5 (-) 24</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21960" target="21994">
+            <data key="SUID">22324</data>
+            <data key="shared name">5 (-) 22</data>
+            <data key="shared interaction">-</data>
+            <data key="name">5 (-) 22</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21960" target="21988">
+            <data key="SUID">22322</data>
+            <data key="shared name">5 (-) 19</data>
+            <data key="shared interaction">-</data>
+            <data key="name">5 (-) 19</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21960" target="21984">
+            <data key="SUID">22320</data>
+            <data key="shared name">5 (-) 17</data>
+            <data key="shared interaction">-</data>
+            <data key="name">5 (-) 17</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21960" target="21982">
+            <data key="SUID">22318</data>
+            <data key="shared name">5 (-) 16</data>
+            <data key="shared interaction">-</data>
+            <data key="name">5 (-) 16</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21960" target="21980">
+            <data key="SUID">22316</data>
+            <data key="shared name">5 (-) 15</data>
+            <data key="shared interaction">-</data>
+            <data key="name">5 (-) 15</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21960" target="21978">
+            <data key="SUID">22314</data>
+            <data key="shared name">5 (-) 14</data>
+            <data key="shared interaction">-</data>
+            <data key="name">5 (-) 14</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21960" target="21976">
+            <data key="SUID">22312</data>
+            <data key="shared name">5 (-) 13</data>
+            <data key="shared interaction">-</data>
+            <data key="name">5 (-) 13</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21960" target="21970">
+            <data key="SUID">22310</data>
+            <data key="shared name">5 (-) 10</data>
+            <data key="shared interaction">-</data>
+            <data key="name">5 (-) 10</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21960" target="21968">
+            <data key="SUID">22308</data>
+            <data key="shared name">5 (-) 9</data>
+            <data key="shared interaction">-</data>
+            <data key="name">5 (-) 9</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21960" target="21966">
+            <data key="SUID">22306</data>
+            <data key="shared name">5 (-) 8</data>
+            <data key="shared interaction">-</data>
+            <data key="name">5 (-) 8</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21960" target="21964">
+            <data key="SUID">22304</data>
+            <data key="shared name">5 (-) 7</data>
+            <data key="shared interaction">-</data>
+            <data key="name">5 (-) 7</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21960" target="21962">
+            <data key="SUID">22302</data>
+            <data key="shared name">5 (-) 6</data>
+            <data key="shared interaction">-</data>
+            <data key="name">5 (-) 6</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21958" target="22108">
+            <data key="SUID">22300</data>
+            <data key="shared name">4 (-) 79</data>
+            <data key="shared interaction">-</data>
+            <data key="name">4 (-) 79</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21958" target="22056">
+            <data key="SUID">22298</data>
+            <data key="shared name">4 (-) 53</data>
+            <data key="shared interaction">-</data>
+            <data key="name">4 (-) 53</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21958" target="22028">
+            <data key="SUID">22296</data>
+            <data key="shared name">4 (-) 39</data>
+            <data key="shared interaction">-</data>
+            <data key="name">4 (-) 39</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21958" target="22024">
+            <data key="SUID">22294</data>
+            <data key="shared name">4 (-) 37</data>
+            <data key="shared interaction">-</data>
+            <data key="name">4 (-) 37</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21958" target="21988">
+            <data key="SUID">22292</data>
+            <data key="shared name">4 (-) 19</data>
+            <data key="shared interaction">-</data>
+            <data key="name">4 (-) 19</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21958" target="21964">
+            <data key="SUID">22290</data>
+            <data key="shared name">4 (-) 7</data>
+            <data key="shared interaction">-</data>
+            <data key="name">4 (-) 7</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21958" target="21962">
+            <data key="SUID">22288</data>
+            <data key="shared name">4 (-) 6</data>
+            <data key="shared interaction">-</data>
+            <data key="name">4 (-) 6</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21958" target="21960">
+            <data key="SUID">22286</data>
+            <data key="shared name">4 (-) 5</data>
+            <data key="shared interaction">-</data>
+            <data key="name">4 (-) 5</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21956" target="22080">
+            <data key="SUID">22284</data>
+            <data key="shared name">3 (-) 65</data>
+            <data key="shared interaction">-</data>
+            <data key="name">3 (-) 65</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21956" target="22074">
+            <data key="SUID">22282</data>
+            <data key="shared name">3 (-) 62</data>
+            <data key="shared interaction">-</data>
+            <data key="name">3 (-) 62</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21956" target="22066">
+            <data key="SUID">22280</data>
+            <data key="shared name">3 (-) 58</data>
+            <data key="shared interaction">-</data>
+            <data key="name">3 (-) 58</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21956" target="22056">
+            <data key="SUID">22278</data>
+            <data key="shared name">3 (-) 53</data>
+            <data key="shared interaction">-</data>
+            <data key="name">3 (-) 53</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21956" target="22052">
+            <data key="SUID">22276</data>
+            <data key="shared name">3 (-) 51</data>
+            <data key="shared interaction">-</data>
+            <data key="name">3 (-) 51</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21956" target="22042">
+            <data key="SUID">22274</data>
+            <data key="shared name">3 (-) 46</data>
+            <data key="shared interaction">-</data>
+            <data key="name">3 (-) 46</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21956" target="22012">
+            <data key="SUID">22272</data>
+            <data key="shared name">3 (-) 31</data>
+            <data key="shared interaction">-</data>
+            <data key="name">3 (-) 31</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21956" target="21970">
+            <data key="SUID">22270</data>
+            <data key="shared name">3 (-) 10</data>
+            <data key="shared interaction">-</data>
+            <data key="name">3 (-) 10</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21956" target="21968">
+            <data key="SUID">22268</data>
+            <data key="shared name">3 (-) 9</data>
+            <data key="shared interaction">-</data>
+            <data key="name">3 (-) 9</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21956" target="21966">
+            <data key="SUID">22266</data>
+            <data key="shared name">3 (-) 8</data>
+            <data key="shared interaction">-</data>
+            <data key="name">3 (-) 8</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21956" target="21960">
+            <data key="SUID">22264</data>
+            <data key="shared name">3 (-) 5</data>
+            <data key="shared interaction">-</data>
+            <data key="name">3 (-) 5</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21952" target="22146">
+            <data key="SUID">22262</data>
+            <data key="shared name">1 (-) 98</data>
+            <data key="shared interaction">-</data>
+            <data key="name">1 (-) 98</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21952" target="22124">
+            <data key="SUID">22260</data>
+            <data key="shared name">1 (-) 87</data>
+            <data key="shared interaction">-</data>
+            <data key="name">1 (-) 87</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21952" target="22100">
+            <data key="SUID">22258</data>
+            <data key="shared name">1 (-) 75</data>
+            <data key="shared interaction">-</data>
+            <data key="name">1 (-) 75</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21952" target="22098">
+            <data key="SUID">22256</data>
+            <data key="shared name">1 (-) 74</data>
+            <data key="shared interaction">-</data>
+            <data key="name">1 (-) 74</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21952" target="22064">
+            <data key="SUID">22254</data>
+            <data key="shared name">1 (-) 57</data>
+            <data key="shared interaction">-</data>
+            <data key="name">1 (-) 57</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21952" target="22062">
+            <data key="SUID">22252</data>
+            <data key="shared name">1 (-) 56</data>
+            <data key="shared interaction">-</data>
+            <data key="name">1 (-) 56</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21952" target="22052">
+            <data key="SUID">22250</data>
+            <data key="shared name">1 (-) 51</data>
+            <data key="shared interaction">-</data>
+            <data key="name">1 (-) 51</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21952" target="22046">
+            <data key="SUID">22248</data>
+            <data key="shared name">1 (-) 48</data>
+            <data key="shared interaction">-</data>
+            <data key="name">1 (-) 48</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21952" target="22042">
+            <data key="SUID">22246</data>
+            <data key="shared name">1 (-) 46</data>
+            <data key="shared interaction">-</data>
+            <data key="name">1 (-) 46</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21952" target="22034">
+            <data key="SUID">22244</data>
+            <data key="shared name">1 (-) 42</data>
+            <data key="shared interaction">-</data>
+            <data key="name">1 (-) 42</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21952" target="22028">
+            <data key="SUID">22242</data>
+            <data key="shared name">1 (-) 39</data>
+            <data key="shared interaction">-</data>
+            <data key="name">1 (-) 39</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21952" target="22026">
+            <data key="SUID">22240</data>
+            <data key="shared name">1 (-) 38</data>
+            <data key="shared interaction">-</data>
+            <data key="name">1 (-) 38</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21952" target="22000">
+            <data key="SUID">22238</data>
+            <data key="shared name">1 (-) 25</data>
+            <data key="shared interaction">-</data>
+            <data key="name">1 (-) 25</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21952" target="21998">
+            <data key="SUID">22236</data>
+            <data key="shared name">1 (-) 24</data>
+            <data key="shared interaction">-</data>
+            <data key="name">1 (-) 24</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21952" target="21996">
+            <data key="SUID">22234</data>
+            <data key="shared name">1 (-) 23</data>
+            <data key="shared interaction">-</data>
+            <data key="name">1 (-) 23</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21952" target="21994">
+            <data key="SUID">22232</data>
+            <data key="shared name">1 (-) 22</data>
+            <data key="shared interaction">-</data>
+            <data key="name">1 (-) 22</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21952" target="21992">
+            <data key="SUID">22230</data>
+            <data key="shared name">1 (-) 21</data>
+            <data key="shared interaction">-</data>
+            <data key="name">1 (-) 21</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21952" target="21984">
+            <data key="SUID">22228</data>
+            <data key="shared name">1 (-) 17</data>
+            <data key="shared interaction">-</data>
+            <data key="name">1 (-) 17</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21952" target="21980">
+            <data key="SUID">22226</data>
+            <data key="shared name">1 (-) 15</data>
+            <data key="shared interaction">-</data>
+            <data key="name">1 (-) 15</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21952" target="21974">
+            <data key="SUID">22224</data>
+            <data key="shared name">1 (-) 12</data>
+            <data key="shared interaction">-</data>
+            <data key="name">1 (-) 12</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21952" target="21972">
+            <data key="SUID">22222</data>
+            <data key="shared name">1 (-) 11</data>
+            <data key="shared interaction">-</data>
+            <data key="name">1 (-) 11</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21952" target="21966">
+            <data key="SUID">22220</data>
+            <data key="shared name">1 (-) 8</data>
+            <data key="shared interaction">-</data>
+            <data key="name">1 (-) 8</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21952" target="21964">
+            <data key="SUID">22218</data>
+            <data key="shared name">1 (-) 7</data>
+            <data key="shared interaction">-</data>
+            <data key="name">1 (-) 7</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21952" target="21962">
+            <data key="SUID">22216</data>
+            <data key="shared name">1 (-) 6</data>
+            <data key="shared interaction">-</data>
+            <data key="name">1 (-) 6</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21952" target="21960">
+            <data key="SUID">22214</data>
+            <data key="shared name">1 (-) 5</data>
+            <data key="shared interaction">-</data>
+            <data key="name">1 (-) 5</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21950" target="22146">
+            <data key="SUID">22212</data>
+            <data key="shared name">0 (-) 98</data>
+            <data key="shared interaction">-</data>
+            <data key="name">0 (-) 98</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21950" target="22142">
+            <data key="SUID">22210</data>
+            <data key="shared name">0 (-) 96</data>
+            <data key="shared interaction">-</data>
+            <data key="name">0 (-) 96</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21950" target="22096">
+            <data key="SUID">22208</data>
+            <data key="shared name">0 (-) 73</data>
+            <data key="shared interaction">-</data>
+            <data key="name">0 (-) 73</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21950" target="22076">
+            <data key="SUID">22206</data>
+            <data key="shared name">0 (-) 63</data>
+            <data key="shared interaction">-</data>
+            <data key="name">0 (-) 63</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21950" target="22072">
+            <data key="SUID">22204</data>
+            <data key="shared name">0 (-) 61</data>
+            <data key="shared interaction">-</data>
+            <data key="name">0 (-) 61</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21950" target="22066">
+            <data key="SUID">22202</data>
+            <data key="shared name">0 (-) 58</data>
+            <data key="shared interaction">-</data>
+            <data key="name">0 (-) 58</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21950" target="22060">
+            <data key="SUID">22200</data>
+            <data key="shared name">0 (-) 55</data>
+            <data key="shared interaction">-</data>
+            <data key="name">0 (-) 55</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21950" target="22056">
+            <data key="SUID">22198</data>
+            <data key="shared name">0 (-) 53</data>
+            <data key="shared interaction">-</data>
+            <data key="name">0 (-) 53</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21950" target="22052">
+            <data key="SUID">22196</data>
+            <data key="shared name">0 (-) 51</data>
+            <data key="shared interaction">-</data>
+            <data key="name">0 (-) 51</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21950" target="22042">
+            <data key="SUID">22194</data>
+            <data key="shared name">0 (-) 46</data>
+            <data key="shared interaction">-</data>
+            <data key="name">0 (-) 46</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21950" target="22038">
+            <data key="SUID">22192</data>
+            <data key="shared name">0 (-) 44</data>
+            <data key="shared interaction">-</data>
+            <data key="name">0 (-) 44</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21950" target="22026">
+            <data key="SUID">22190</data>
+            <data key="shared name">0 (-) 38</data>
+            <data key="shared interaction">-</data>
+            <data key="name">0 (-) 38</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21950" target="22024">
+            <data key="SUID">22188</data>
+            <data key="shared name">0 (-) 37</data>
+            <data key="shared interaction">-</data>
+            <data key="name">0 (-) 37</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21950" target="22020">
+            <data key="SUID">22186</data>
+            <data key="shared name">0 (-) 35</data>
+            <data key="shared interaction">-</data>
+            <data key="name">0 (-) 35</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21950" target="22010">
+            <data key="SUID">22184</data>
+            <data key="shared name">0 (-) 30</data>
+            <data key="shared interaction">-</data>
+            <data key="name">0 (-) 30</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21950" target="22006">
+            <data key="SUID">22182</data>
+            <data key="shared name">0 (-) 28</data>
+            <data key="shared interaction">-</data>
+            <data key="name">0 (-) 28</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21950" target="22002">
+            <data key="SUID">22180</data>
+            <data key="shared name">0 (-) 26</data>
+            <data key="shared interaction">-</data>
+            <data key="name">0 (-) 26</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21950" target="21996">
+            <data key="SUID">22178</data>
+            <data key="shared name">0 (-) 23</data>
+            <data key="shared interaction">-</data>
+            <data key="name">0 (-) 23</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21950" target="21990">
+            <data key="SUID">22176</data>
+            <data key="shared name">0 (-) 20</data>
+            <data key="shared interaction">-</data>
+            <data key="name">0 (-) 20</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21950" target="21988">
+            <data key="SUID">22174</data>
+            <data key="shared name">0 (-) 19</data>
+            <data key="shared interaction">-</data>
+            <data key="name">0 (-) 19</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21950" target="21986">
+            <data key="SUID">22172</data>
+            <data key="shared name">0 (-) 18</data>
+            <data key="shared interaction">-</data>
+            <data key="name">0 (-) 18</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21950" target="21982">
+            <data key="SUID">22170</data>
+            <data key="shared name">0 (-) 16</data>
+            <data key="shared interaction">-</data>
+            <data key="name">0 (-) 16</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21950" target="21974">
+            <data key="SUID">22168</data>
+            <data key="shared name">0 (-) 12</data>
+            <data key="shared interaction">-</data>
+            <data key="name">0 (-) 12</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21950" target="21972">
+            <data key="SUID">22166</data>
+            <data key="shared name">0 (-) 11</data>
+            <data key="shared interaction">-</data>
+            <data key="name">0 (-) 11</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21950" target="21968">
+            <data key="SUID">22164</data>
+            <data key="shared name">0 (-) 9</data>
+            <data key="shared interaction">-</data>
+            <data key="name">0 (-) 9</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21950" target="21964">
+            <data key="SUID">22162</data>
+            <data key="shared name">0 (-) 7</data>
+            <data key="shared interaction">-</data>
+            <data key="name">0 (-) 7</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21950" target="21962">
+            <data key="SUID">22160</data>
+            <data key="shared name">0 (-) 6</data>
+            <data key="shared interaction">-</data>
+            <data key="name">0 (-) 6</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21950" target="21960">
+            <data key="SUID">22158</data>
+            <data key="shared name">0 (-) 5</data>
+            <data key="shared interaction">-</data>
+            <data key="name">0 (-) 5</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21950" target="21958">
+            <data key="SUID">22156</data>
+            <data key="shared name">0 (-) 4</data>
+            <data key="shared interaction">-</data>
+            <data key="name">0 (-) 4</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21950" target="21956">
+            <data key="SUID">22154</data>
+            <data key="shared name">0 (-) 3</data>
+            <data key="shared interaction">-</data>
+            <data key="name">0 (-) 3</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21950" target="21954">
+            <data key="SUID">22152</data>
+            <data key="shared name">0 (-) 2</data>
+            <data key="shared interaction">-</data>
+            <data key="name">0 (-) 2</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+        <edge source="21950" target="21952">
+            <data key="SUID">22150</data>
+            <data key="shared name">0 (-) 1</data>
+            <data key="shared interaction">-</data>
+            <data key="name">0 (-) 1</data>
+            <data key="selected">false</data>
+            <data key="interaction">-</data>
+        </edge>
+    </graph>
 </graphml>

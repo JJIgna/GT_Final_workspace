@@ -88,7 +88,6 @@ def TABUCOL(k: int, rep: int, nbmax: int, G: nx.Graph):
         #   update counter
         nbiter += 1
 
-
         #   check if f(s) = 0, if so break
         if fs == 0:
             break
@@ -96,7 +95,7 @@ def TABUCOL(k: int, rep: int, nbmax: int, G: nx.Graph):
     # if f(s) = 0, return coloring
     if fs == 0:
         for n in G:
-            G.nodes[n]["color"] = colors[G.nodes[n]["color"]-1]
+            G.nodes[n]["color"] = colors[G.nodes[n]["color"] - 1]
             nx.write_graphml(G, path="../graphs/tabu/tabutest1.graphml")
         return 0
     else:
